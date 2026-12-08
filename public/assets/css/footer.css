@@ -1,0 +1,144 @@
+/* ==========================================================================
+   ADDA – Footer (Website Brief §02)
+   ========================================================================== */
+
+.site-footer {
+  position: relative;
+  background: var(--adda-graphite);
+  border-top: 1px solid var(--adda-rule);
+  color: var(--adda-silver);
+}
+.site-footer::before {
+  /* swoosh accent along the top edge */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: min(420px, 50%);
+  height: 3px;
+  background: var(--adda-swoosh);
+}
+
+.footer-main {
+  display: grid;
+  gap: var(--sp-7);
+  padding-block: var(--sp-9) var(--sp-8);
+}
+@media (min-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1.4fr repeat(3, 1fr);
+    gap: var(--sp-6);
+  }
+}
+
+.footer-brand > * + * { margin-top: var(--sp-5); }
+.footer-brand img {
+  width: 210px;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  margin-left: -14px;
+  -webkit-mask-image: radial-gradient(ellipse 58% 70% at 50% 45%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse 58% 70% at 50% 45%, #000 70%, transparent 100%);
+}
+.footer-brand .motto { font-size: 1.375rem; }
+.footer-brand p { max-width: 24rem; color: var(--adda-muted); }
+
+.footer-title {
+  margin-bottom: var(--sp-4);
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--adda-white);
+}
+.footer-list { list-style: none; }
+.footer-list li + li { margin-top: 0.35rem; }
+.footer-list a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+  padding-block: 0.25rem;
+  color: var(--adda-silver);
+  background-image: linear-gradient(var(--adda-pink), var(--adda-pink));
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size var(--t-med) var(--ease), color var(--t-fast) var(--ease);
+}
+.footer-list a:hover,
+.footer-list a[aria-current] { color: var(--adda-white); background-size: 100% 2px; }
+.footer-list .sb { font-size: 0.9375rem; }
+.footer-list__sub { font-size: var(--fs-small); color: var(--adda-muted); }
+
+.footer-contact > * + * { margin-top: var(--sp-4); }
+.footer-contact address { font-style: normal; }
+.footer-contact .pending-tag { margin-top: var(--sp-2); }
+
+.social-list {
+  display: flex;
+  gap: var(--sp-2);
+  list-style: none;
+}
+.social-list a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--adda-rule);
+  border-radius: var(--radius);
+  color: var(--adda-silver);
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+.social-list a:hover { background: var(--adda-pink); border-color: var(--adda-pink); color: var(--adda-white); }
+.social-list svg { width: 20px; height: 20px; }
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding-block: var(--sp-5);
+  border-top: 1px solid var(--adda-panel);
+  font-size: var(--fs-small);
+  color: var(--adda-muted);
+}
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
+  list-style: none;
+}
+.footer-legal a:hover { color: var(--adda-white); text-decoration: underline; text-decoration-color: var(--adda-pink); text-underline-offset: 4px; }
+
+/* Mobile: footer link groups collapse into accordions */
+@media (max-width: 899.98px) {
+  .footer-group { border-top: 1px solid var(--adda-panel); }
+  .footer-group summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    list-style: none;
+    cursor: pointer;
+  }
+  .footer-group summary::-webkit-details-marker { display: none; }
+  .footer-group summary .footer-title { margin: 0; }
+  .footer-group summary::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid var(--adda-gold);
+    border-bottom: 2px solid var(--adda-gold);
+    transform: rotate(45deg) translateY(-3px);
+    transition: transform var(--t-fast) var(--ease);
+  }
+  .footer-group[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
+  .footer-group > :not(summary) { padding-bottom: var(--sp-5); }
+  .footer-main { gap: 0; }
+  .footer-brand { padding-bottom: var(--sp-7); }
+}
+@media (min-width: 900px) {
+  .footer-group summary { pointer-events: none; list-style: none; }
+  .footer-group summary::-webkit-details-marker { display: none; }
+}

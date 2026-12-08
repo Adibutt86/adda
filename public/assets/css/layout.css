@@ -1,0 +1,88 @@
+/* ==========================================================================
+   ADDA – Layout: container, sections, themes, grid
+   12-column grid, max 1280px, 24px gutters (Website Brief §03)
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--page-pad) * 2);
+  margin-inline: auto;
+  padding-inline: var(--page-pad);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-y);
+}
+.section--lg { padding-block: var(--section-y-lg); }
+.section--sm { padding-block: var(--section-y-sm); }
+
+/* Themes ------------------------------------------------------------------ */
+.theme-dark {
+  background: var(--adda-graphite);
+  color: var(--adda-silver);
+}
+.theme-light {
+  background: var(--adda-white);
+  color: var(--adda-graphite);
+}
+.theme-silver {
+  background: var(--adda-silver);
+  color: var(--adda-graphite);
+}
+.theme-light h1, .theme-light h2, .theme-light h3, .theme-light h4,
+.theme-silver h1, .theme-silver h2, .theme-silver h3, .theme-silver h4 {
+  color: var(--adda-graphite);
+}
+
+/* Consecutive dark sections get a hairline so the page keeps its rhythm
+   (also across gated sections that are hidden until content is approved) */
+.theme-dark + .theme-dark,
+.theme-dark + [hidden] + .theme-dark {
+  box-shadow: inset 0 1px 0 var(--adda-panel);
+}
+
+/* 12-column grid ---------------------------------------------------------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+@media (min-width: 600px) {
+  .grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
+
+.col-full { grid-column: 1 / -1; }
+
+@media (min-width: 900px) {
+  .col-md-4 { grid-column: span 4; }
+  .col-md-5 { grid-column: span 5; }
+  .col-md-6 { grid-column: span 6; }
+  .col-md-7 { grid-column: span 7; }
+  .col-md-8 { grid-column: span 8; }
+}
+
+/* Section heading row ----------------------------------------------------- */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-5) var(--sp-7);
+  margin-bottom: clamp(2rem, 1.4rem + 2vw, 3rem);
+}
+.section-head__text { max-width: 46rem; }
+.section-head__text > * + * { margin-top: var(--sp-4); }
+.section-head--center {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.section-head--center .section-head__text { margin-inline: auto; }
+
+/* Stack utility */
+.stack > * + * { margin-top: var(--sp-4); }
+.stack-lg > * + * { margin-top: var(--sp-6); }

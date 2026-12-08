@@ -1,0 +1,158 @@
+/* ==========================================================================
+   ADDA – Motion system (approved 4 December 2026; design-system.md §9)
+   One authored moment (the hero logo light sweep), motion that explains
+   (process line, technical drawings), quiet feedback on hover and press.
+   No fade-up on scroll, no infinite loops.
+
+   Every movement lives inside `prefers-reduced-motion: no-preference`.
+   With reduced motion the page is static and complete. Content is never
+   hidden waiting for JavaScript: in-view states are added by
+   assets/js/modules/motion.js (`[data-motion]` → `.is-in`, once).
+   Loaded last on every page.
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* ---- Home hero: headline visible at first paint (LCP); supporting lines follow ---- */
+  .js .hero [data-hero-anim] {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: hero-in 600ms var(--ease-out) var(--d, 0ms) forwards;
+  }
+  .js .hero__visual[data-hero-anim] {
+    transform: scale(0.985);
+    animation: hero-in 1000ms var(--ease-out) 0ms forwards;
+  }
+
+  /* ---- Home hero: one-time light sweep across the chrome A ----
+     A light band masked to the artwork's own luminance, so light only
+     travels over the bright chrome. The logo file is never altered. */
+  @supports ((mask-mode: luminance) or (-webkit-mask-source-type: luminance)) {
+    .hero__sweep {
+      display: block;
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      mix-blend-mode: screen;
+      mix-blend-mode: plus-lighter;
+      -webkit-mask-image:
+        url("../img/brand/adda-logo-master-768.webp"),
+        linear-gradient(180deg, transparent 0%, #000 14%, #000 72%, transparent 100%),
+        linear-gradient(90deg, transparent 0%, #000 4.5%, #000 95.5%, transparent 100%);
+      mask-image:
+        url("../img/brand/adda-logo-master-768.webp"),
+        linear-gradient(180deg, transparent 0%, #000 14%, #000 72%, transparent 100%),
+        linear-gradient(90deg, transparent 0%, #000 4.5%, #000 95.5%, transparent 100%);
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      mask-mode: luminance, alpha, alpha;
+      -webkit-mask-source-type: luminance, alpha, alpha;
+      mask-composite: intersect;
+      -webkit-mask-composite: source-in;
+    }
+    .hero__sweep::before {
+      content: "";
+      position: absolute;
+      top: -10%;
+      bottom: -10%;
+      left: -30%;
+      width: 30%;
+      background: linear-gradient(100deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.15) 22%,
+        rgba(255, 255, 255, 1) 46%,
+        rgba(255, 0, 149, 0.95) 58%,
+        rgba(255, 208, 0, 0.85) 68%,
+        transparent 84%);
+      transform: translateX(0) skewX(-14deg);
+      animation: hero-sweep 1400ms cubic-bezier(0.45, 0.05, 0.3, 1) 850ms 1 both;
+    }
+    /* "ADDA." in the headline lights up as the sweep leaves the logo */
+    .hero__adda { animation: hero-adda 700ms var(--ease-out) 1750ms 1 both; }
+  }
+
+  /* ---- How it works (home, BUILD, TEK, QUAL, audience pages):
+          the pink→gold line draws through the steps; circles fill as it passes ---- */
+  .js .process-steps[data-motion]::before {
+    transform: scaleY(0);
+    transform-origin: top center;
+    transition: transform 1100ms var(--ease-in-out);
+  }
+  .js .process-steps[data-motion] .process-step__num {
+    border-color: var(--adda-rule);
+    transform: scale(0.82);
+    transition: border-color 260ms var(--ease-out), transform 420ms var(--ease-out);
+  }
+  .js .process-steps[data-motion] .process-step:nth-child(2) .process-step__num { transition-delay: 300ms; }
+  .js .process-steps[data-motion] .process-step:nth-child(3) .process-step__num { transition-delay: 600ms; }
+  .js .process-steps[data-motion] .process-step:nth-child(4) .process-step__num { transition-delay: 900ms; }
+  .js .process-steps[data-motion] .process-step:nth-child(5) .process-step__num { transition-delay: 1100ms; }
+  .js .process-steps[data-motion].is-in::before { transform: none; }
+  .js .process-steps[data-motion].is-in .process-step__num { transform: none; border-color: var(--adda-gold); }
+  .js .process-steps[data-motion].is-in .process-step:first-child .process-step__num { border-color: var(--adda-pink); }
+  @media (min-width: 900px) {
+    .js .process-steps[data-motion]::before { transform: scaleX(0); transform-origin: left center; }
+  }
+
+  /* ---- Technical drawings (product cards, TEK detail pages):
+          frame → pink detail → gold dimensions draw themselves once ---- */
+  .js [data-motion]:not(.is-in) .draw { stroke-dashoffset: var(--len, 1200); }
+  .js [data-motion] .draw { transition: stroke-dashoffset 1200ms var(--ease-in-out); }
+  .js [data-motion] [stroke="#FF0095"].draw,
+  .js [data-motion] [stroke="#FF0095"] .draw { transition-delay: 250ms; }
+  .js [data-motion] [stroke="#FFD000"].draw,
+  .js [data-motion] [stroke="#FFD000"] .draw { transition-delay: 500ms; transition-duration: 800ms; }
+
+  /* ---- ICE status: one double pulse when it comes into view, then still ---- */
+  .js .ice__status[data-motion].is-in .ice__status-dot { animation: status-pulse 1400ms var(--ease-out) 2; }
+
+  /* ---- Disclosures (NOMICS method): smooth open/close where supported ---- */
+  :root { interpolate-size: allow-keywords; }
+  .method::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition: block-size 260ms var(--ease-out), content-visibility 260ms allow-discrete;
+  }
+  .method[open]::details-content { block-size: auto; }
+
+  /* ---- Press feedback timing ---- */
+  .btn { transition-duration: 160ms; transition-timing-function: var(--ease-out); }
+}
+
+/* ---- Hover: only on devices that really hover ---- */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .audience-card .media img { transition: transform 500ms var(--ease-out); }
+  .audience-card:hover .media img { transform: scale(1.03); }
+  .subbrand-tile svg { transition: transform 200ms var(--ease-out); }
+  .subbrand-tile:hover svg { transform: translateX(4px); }
+  .link-arrow svg,
+  .btn svg { transition: transform 200ms var(--ease-out); }
+}
+
+/* Reduced motion: also stop the decorative hover/press transforms that
+   other files define (feedback by colour and outline remains). */
+@media (prefers-reduced-motion: reduce) {
+  .btn svg,
+  .link-arrow svg,
+  .audience-card__cta svg,
+  .subbrand-tile svg,
+  .media img { transition: none !important; transform: none !important; }
+  .btn--primary::after { transition: none; }
+}
+
+@keyframes hero-in { to { opacity: 1; transform: none; } }
+@keyframes hero-sweep {
+  from { transform: translateX(0) skewX(-14deg); }
+  to   { transform: translateX(470%) skewX(-14deg); }
+}
+@keyframes hero-adda {
+  from { color: var(--adda-white); }
+  to   { color: var(--adda-pink); }
+}
+@keyframes status-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 208, 0, 0.55); }
+  70%, 100% { box-shadow: 0 0 0 10px rgba(255, 208, 0, 0); }
+}

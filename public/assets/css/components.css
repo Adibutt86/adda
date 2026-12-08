@@ -1,0 +1,433 @@
+/* ==========================================================================
+   ADDA – Reusable components
+   Buttons, eyebrows, links, chips, labels, media, notices, dialog
+   (all motion lives in motion.css)
+   ========================================================================== */
+
+/* Eyebrow (small uppercase label – gold on dark, graphite on light) -------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin: 0;
+  font-size: var(--fs-eyebrow);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-label);
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--adda-gold);
+}
+.eyebrow--pink { color: var(--adda-pink); }
+/* Small pink text on the panel colour is 3.9:1 – on panel cards the pink
+   eyebrow sits on a graphite tag instead (4.8:1, WCAG AA). */
+.trust-card .eyebrow--pink {
+  align-self: flex-start;
+  padding: 0.3rem 0.55rem;
+  border-radius: var(--radius);
+  background: var(--adda-graphite);
+}
+.eyebrow--muted { color: var(--adda-muted); }
+.theme-light .eyebrow,
+.theme-silver .eyebrow { color: var(--adda-graphite); }
+.eyebrow--ruled::before {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background: var(--adda-pink);
+}
+
+/* Short pink rule (brand guide p. 1) */
+.rule-pink {
+  display: block;
+  width: 64px;
+  height: 4px;
+  border: 0;
+  margin: 0;
+  background: var(--adda-pink);
+}
+
+/* Lead paragraph */
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--adda-silver);
+}
+.theme-light .lead,
+.theme-silver .lead { color: var(--adda-graphite); }
+
+.text-muted { color: var(--adda-muted); }
+.theme-light .text-muted,
+.theme-silver .text-muted { color: var(--adda-rule); }
+
+/* Sub-brand names – colours follow brand guide pp. 5–6 -------------------- */
+.sb { font-weight: var(--fw-heavy); text-transform: uppercase; letter-spacing: 0.01em; }
+.sb--pink { color: var(--adda-pink); }
+.sb--gold { color: var(--adda-gold); }
+/* Gold fails contrast on light backgrounds → graphite on light */
+.theme-light .sb--gold,
+.theme-silver .sb--gold { color: var(--adda-graphite); }
+
+/* Motto & punchline ------------------------------------------------------- */
+.motto {
+  font-weight: var(--fw-heavy);
+  line-height: 1.2;
+}
+.motto__a { color: var(--adda-pink); }
+.motto__b { color: var(--adda-gold); }
+
+.punchline { font-weight: var(--fw-heavy); color: var(--adda-white); }
+.punchline__we { color: var(--adda-gold); }
+
+/* Buttons ----------------------------------------------------------------- */
+.btn {
+  --btn-bg: transparent;
+  --btn-fg: var(--adda-white);
+  --btn-bd: transparent;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+  min-height: 52px;
+  padding: 0 1.75rem;
+  border: 2px solid var(--btn-bd);
+  border-radius: var(--radius);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: var(--fs-btn);
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  isolation: isolate;
+  overflow: hidden;
+  transition: background-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease),
+    border-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.btn svg { width: 20px; height: 20px; flex: none; transition: transform var(--t-fast) var(--ease); }
+.btn:hover svg { transform: translateX(4px); }
+.btn:active { transform: scale(0.97); }   /* press feedback – kept under reduced motion */
+
+/* Primary – pink with WHITE text: only at 19px+ (large text, 3.7:1) */
+.btn--primary {
+  --btn-bg: var(--adda-pink);
+  --btn-fg: var(--adda-white);
+  --btn-bd: var(--adda-pink);
+}
+.btn--primary::after {
+  /* subtle sheen sweep on hover – decorative only */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.22) 50%, transparent 70%);
+  transform: translateX(-110%);
+  transition: transform 600ms var(--ease);
+}
+.btn--primary:hover::after { transform: translateX(110%); }
+.btn--primary:hover { --btn-bd: var(--adda-white); }
+
+/* Small primary – below 19px the label must be GRAPHITE on pink (4.8:1) */
+.btn--sm {
+  min-height: 44px;
+  padding: 0 1.125rem;
+  font-size: var(--fs-btn-sm);
+}
+.btn--primary.btn--sm { --btn-fg: var(--adda-graphite); }
+
+/* Secondary – outline */
+.btn--outline {
+  --btn-fg: var(--adda-white);
+  --btn-bd: var(--adda-white);
+}
+.btn--outline:hover {
+  --btn-bg: var(--adda-white);
+  --btn-fg: var(--adda-graphite);
+}
+.theme-light .btn--outline,
+.theme-silver .btn--outline {
+  --btn-fg: var(--adda-graphite);
+  --btn-bd: var(--adda-graphite);
+}
+.theme-light .btn--outline:hover,
+.theme-silver .btn--outline:hover {
+  --btn-bg: var(--adda-graphite);
+  --btn-fg: var(--adda-white);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+}
+
+/* Small screens: long labels wrap instead of being clipped (font size stays 19px / 15px) */
+@media (max-width: 599.98px) {
+  .btn:not(.btn--sm) {
+    max-width: 100%;
+    padding: 0.8rem 1.25rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .btn--sm {
+    max-width: 100%;
+    padding-block: 0.65rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+}
+
+/* Text link with arrow ---------------------------------------------------- */
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-weight: var(--fw-bold);
+  color: var(--adda-white);
+  background-image: linear-gradient(var(--adda-pink), var(--adda-pink));
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 2px;
+  transition: background-size var(--t-med) var(--ease), color var(--t-fast) var(--ease);
+}
+.link-arrow svg { width: 18px; height: 18px; color: var(--adda-gold); transition: transform var(--t-fast) var(--ease); }
+.link-arrow:hover { background-size: 100% 2px; }
+.link-arrow:hover svg { transform: translateX(4px); }
+.theme-light .link-arrow,
+.theme-silver .link-arrow {
+  color: var(--adda-graphite);
+  background-size: 100% 2px;
+}
+.theme-light .link-arrow svg,
+.theme-silver .link-arrow svg { color: var(--adda-graphite); }
+.theme-light .link-arrow:hover,
+.theme-silver .link-arrow:hover { background-size: 100% 4px; }
+
+/* Chips ------------------------------------------------------------------- */
+.chip-list { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--adda-rule);
+  border-radius: var(--radius);
+  background: var(--adda-panel);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  color: var(--adda-silver);
+}
+.chip::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--adda-pink);
+}
+.chip--plain::before { display: none; }
+.theme-light .chip,
+.theme-silver .chip {
+  background: transparent;
+  border-color: var(--adda-rule);
+  color: var(--adda-graphite);
+}
+
+/* Pending / client-input tag --------------------------------------------- */
+.pending-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px dashed var(--adda-muted);
+  border-radius: var(--radius);
+  font-size: 0.75rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--adda-muted);
+  white-space: normal;
+}
+.pending-tag::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--adda-gold);
+}
+.theme-light .pending-tag,
+.theme-silver .pending-tag {
+  border-color: var(--adda-rule);
+  color: var(--adda-rule);
+}
+.theme-light .pending-tag::before,
+.theme-silver .pending-tag::before { background: var(--adda-pink); }
+
+/* Media frame + concept image label -------------------------------------- */
+.media {
+  position: relative;
+  overflow: hidden;
+  background: var(--adda-panel);
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-slow) var(--ease);
+}
+.concept-label {
+  position: absolute;
+  z-index: 2;
+  right: var(--sp-3);
+  bottom: var(--sp-3);
+  padding: 0.25rem 0.55rem;
+  background: rgba(21, 24, 32, 0.86);
+  border: 1px solid rgba(220, 225, 232, 0.25);
+  border-radius: var(--radius);
+  font-size: 0.6875rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--adda-silver);
+  pointer-events: none;
+}
+.concept-label--top { top: var(--sp-3); bottom: auto; }
+
+/* Image placeholder (awaiting client photography) */
+.img-placeholder {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 12rem;
+  padding: var(--sp-5);
+  background:
+    repeating-linear-gradient(135deg, rgba(220, 225, 232, 0.04) 0 2px, transparent 2px 14px),
+    var(--adda-panel);
+  border-left: var(--edge-bar) solid var(--adda-pink);
+  text-align: center;
+}
+
+/* Pink edge bar – brand guide page frame device -------------------------- */
+.edge-bar { position: relative; }
+.edge-bar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--edge-bar);
+  background: var(--adda-pink);
+}
+
+/* Swoosh line (pink → gold) ---------------------------------------------- */
+.swoosh-line {
+  height: 3px;
+  background: var(--adda-swoosh);
+  border-radius: 3px;
+}
+
+/* Notice / disclaimer ----------------------------------------------------- */
+.notice {
+  display: flex;
+  gap: var(--sp-3);
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--adda-muted);
+}
+.notice svg { width: 18px; height: 18px; flex: none; margin-top: 1px; color: var(--adda-gold); }
+.theme-light .notice,
+.theme-silver .notice { color: var(--adda-rule); }
+.theme-light .notice svg,
+.theme-silver .notice svg { color: var(--adda-graphite); }
+
+/* Numerals (brand guide p. 8) */
+.numeral {
+  font-weight: var(--fw-heavy);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--adda-pink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Icon base */
+.icon { width: 24px; height: 24px; flex: none; }
+
+/* Dialog (pages in next phase / pending links) ---------------------------- */
+.dialog {
+  width: min(34rem, calc(100vw - 2rem));
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--adda-panel);
+  color: var(--adda-silver);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+.dialog::backdrop {
+  background: rgba(21, 24, 32, 0.82);
+  backdrop-filter: blur(4px);
+}
+.dialog[open] { animation: dialog-in var(--t-med) var(--ease); }
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.dialog__inner {
+  position: relative;
+  padding: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  border-left: var(--edge-bar) solid var(--adda-pink);
+}
+.dialog__inner > * + * { margin-top: var(--sp-4); }
+.dialog__title { font-size: var(--fs-h3); font-weight: var(--fw-heavy); }
+.dialog__tagline { font-size: var(--fs-lead); color: var(--adda-white); }
+.dialog__close {
+  position: absolute;
+  top: var(--sp-3);
+  right: var(--sp-3);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--adda-silver);
+}
+.dialog__close:hover { background: var(--adda-panel-2); color: var(--adda-white); }
+.dialog .btn-row { margin-top: var(--sp-6); }
+
+/* Review mode banner (?review=1 shows hidden sections) -------------------- */
+.review-banner {
+  position: relative;
+  z-index: 5;
+  padding: var(--sp-3) var(--page-pad);
+  background: var(--adda-gold);
+  color: var(--adda-graphite);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  text-align: center;
+}
+.review-banner a { text-decoration: underline; }
+.review-flag {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--sp-6);
+}
+
+/* Dark element inside a light/silver section: restore dark-theme colours
+   (gold sub-brand names and eyebrows would otherwise switch to graphite) */
+.theme-light .is-dark .sb--gold,
+.theme-silver .is-dark .sb--gold,
+.theme-light .is-dark .eyebrow,
+.theme-silver .is-dark .eyebrow { color: var(--adda-gold); }
+.theme-light .is-dark .pending-tag,
+.theme-silver .is-dark .pending-tag { border-color: var(--adda-muted); color: var(--adda-muted); }
+.theme-light .is-dark .pending-tag::before,
+.theme-silver .is-dark .pending-tag::before { background: var(--adda-gold); }
