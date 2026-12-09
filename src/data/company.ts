@@ -33,11 +33,25 @@ export type TeamMember = {
   designation?: string;
   role?: string;
   photo?: ImageName;
+  bio?: string;
+  focus?: string[];
 };
 
 export const TEAM: TeamMember[] = [
-  { name: "Adrian" },
-  { name: "Damien" },
+  {
+    name: "Adrian",
+    designation: "Project enquiries",
+    role: "Your first call for new builds",
+    bio: "Adrian is the person to speak to when you are weighing up a timber frame home or development. He listens to what you are trying to build, talks through your plans and helps you work out the right next step.",
+    focus: ["New build enquiries", "Plans and quotations", "Timber frame packages"],
+  },
+  {
+    name: "Damien",
+    designation: "Production and delivery",
+    role: "From the workshop to the roofline",
+    bio: "Damien looks after the practical side, keeping your frames, trusses and floor systems moving from the workshop to your site on schedule. Talk to him about timing, delivery and how the build will come together.",
+    focus: ["Trusses and joists", "Workshop to site", "Delivery planning"],
+  },
 ];
 
 export const MAP_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(CONTACT.mapQuery)}&output=embed`;

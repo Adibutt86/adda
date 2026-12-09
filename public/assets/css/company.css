@@ -268,3 +268,39 @@
     }
   }
 }
+
+/* Team: two-column "Meet the team" ----------------------------------------------- */
+.team-meet { background: linear-gradient(180deg, #f4f6f9 0%, var(--adda-silver) 100%); color: var(--adda-graphite); }
+.team-meet__grid { display: grid; gap: var(--sp-7); align-items: start; }
+@media (min-width: 1000px) { .team-meet__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--sp-9); } .team-meet__intro { position: sticky; top: calc(var(--header-h-scrolled) + 2rem); } }
+.team-meet .eyebrow { color: var(--adda-graphite); }
+.team-meet h2 { color: var(--adda-graphite); font-size: var(--fs-h2); letter-spacing: var(--track-h2); line-height: 1.05; margin-top: var(--sp-3); }
+.team-meet__intro > * + * { margin-top: var(--sp-5); }
+.team-meet__intro p { color: #3a4150; line-height: 1.7; font-size: 1.0625rem; }
+.team-meet__intro .team-meet__lead { font-size: 1.25rem; line-height: 1.5; font-weight: var(--fw-bold); color: var(--adda-graphite); }
+.team-meet__points { list-style: none; display: grid; gap: var(--sp-3); padding: 0; }
+.team-meet__points li { position: relative; padding-left: var(--sp-5); color: var(--adda-graphite); font-weight: var(--fw-bold); }
+.team-meet__points li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.9rem; height: 3px; background: var(--adda-pink); }
+.team-meet__contact { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-4) var(--sp-5); padding-top: var(--sp-5); border-top: 1px solid rgba(21, 24, 32, 0.18); }
+.team-meet__contact > a:not(.btn) { color: var(--adda-graphite); font-weight: var(--fw-bold); text-decoration: underline; text-decoration-color: var(--adda-pink); text-decoration-thickness: 2px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.team-meet__list { display: grid; gap: var(--sp-5); list-style: none; margin: 0; padding: 0; }
+.team-meet__card { display: grid; background: #fff; color: var(--adda-graphite); border-left: var(--edge-bar) solid var(--adda-pink); box-shadow: 0 10px 30px rgba(21, 24, 32, 0.08); overflow: hidden; transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out); }
+.team-meet__card:nth-child(even) { border-left-color: var(--adda-gold); }
+@media (min-width: 640px) { .team-meet__card { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); } }
+.team-meet__card .person-card__photo { aspect-ratio: 4 / 4.4; height: 100%; background: linear-gradient(160deg, #e6eaf0 0%, #cfd6e0 100%); }
+.team-meet__card .person-card__photo circle, .team-meet__card .person-card__photo path { fill: rgba(21, 24, 32, 0.22); }
+.team-meet__body { display: grid; gap: var(--sp-3); align-content: center; padding: var(--sp-6); }
+.team-meet__index { margin: 0; font-size: var(--fs-small); font-weight: var(--fw-heavy); letter-spacing: 0.14em; color: var(--adda-pink); }
+.team-meet__body h3 { margin: 0; color: var(--adda-graphite); font-size: var(--fs-h2); letter-spacing: var(--track-h2); line-height: 1.05; }
+.team-meet__designation { margin: 0; font-weight: var(--fw-heavy); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8125rem; color: #8a6d00; }
+.team-meet__role { margin: 0; font-weight: var(--fw-bold); font-size: 1.0625rem; color: var(--adda-graphite); }
+.team-meet__bio { margin: 0; color: #3a4150; line-height: 1.65; }
+.team-meet__tags { display: flex; flex-wrap: wrap; gap: var(--sp-2); list-style: none; margin: var(--sp-2) 0 0; padding: 0; }
+.team-meet__tags li { padding: 0.3rem 0.7rem; font-size: 0.8125rem; font-weight: var(--fw-bold); color: var(--adda-graphite); background: #eef1f5; border-bottom: 2px solid var(--adda-pink); }
+.team-meet__phone { display: inline-flex; align-items: center; gap: var(--sp-2); margin-top: var(--sp-3); font-weight: var(--fw-bold); color: var(--adda-graphite); text-decoration: underline; text-decoration-color: var(--adda-pink); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.team-meet__phone svg { width: 1rem; height: 1rem; fill: currentColor; color: var(--adda-pink); }
+.team-meet__phone:hover { text-decoration-thickness: 4px; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .team-meet__card:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(21, 24, 32, 0.16); } }
+.team-meet__card .person-card__photo { position: relative; aspect-ratio: auto; height: auto; min-height: 16rem; overflow: hidden; }
+.team-meet__card .person-card__photo svg, .team-meet__card .person-card__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.team-meet__card .person-card__photo svg { padding: var(--sp-5) var(--sp-5) 0; }

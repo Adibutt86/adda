@@ -68,36 +68,59 @@ export default function TeamPage() {
           </div>
         </section>
 
-        <section className="section section--lg theme-silver" aria-labelledby="team-title">
-          <div className="container">
-            <div className="section-head">
-              <div className="section-head__text">
-                <p className="eyebrow">Meet the team</p>
-                <h2 id="team-title">The people behind ADDA.</h2>
-                <p className="lead">Each member of the team, and the part they play in bringing your project to life.</p>
+        <section className="section section--lg team-meet" aria-labelledby="team-title">
+          <div className="container team-meet__grid">
+            <div className="team-meet__intro">
+              <p className="eyebrow eyebrow--ruled">Meet the team</p>
+              <h2 id="team-title">The people behind ADDA.</h2>
+              <p className="team-meet__lead">
+                Each member of the team, and the part they play in bringing your project to life.
+              </p>
+              <p>
+                Every ADDA project starts with a conversation. You speak to the same people from the first sketch to
+                the day the frame goes up, so nothing gets lost between design, workshop and site.
+              </p>
+              <ul className="team-meet__points" role="list">
+                <li>One point of contact from enquiry to delivery</li>
+                <li>Straight answers on timing, cost and what is possible</li>
+                <li>Built in Monaghan, delivered across Ireland</li>
+              </ul>
+              <div className="team-meet__contact">
+                <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+                <a href="/contact/" className="btn btn--primary btn--sm">
+                  Contact the team <Icon name="arrow" />
+                </a>
               </div>
             </div>
-            <ul className="person-grid" role="list">
-              {TEAM.map((m) => (
-                <li className="person-card" key={m.name}>
-                  <Portrait member={m} />
-                  <div className="person-card__body">
-                    <h3>{m.name}</h3>
-                    <p className={`person-card__designation${m.designation ? "" : " is-empty"}`}>
-                      {m.designation ?? "Designation to be added"}
-                    </p>
-                    <p className={`person-card__role${m.role ? "" : " is-empty"}`}>{m.role ?? "Role to be added"}</p>
-                  </div>
-                </li>
-              ))}
+            <ul className="team-meet__list" role="list">
+              {TEAM.map((m, i) => {
+                const phone = CONTACT.phones.find((p) => p.name === m.name);
+                return (
+                  <li className="team-meet__card" key={m.name}>
+                    <Portrait member={m} />
+                    <div className="team-meet__body">
+                      <p className="team-meet__index">{String(i + 1).padStart(2, "0")}</p>
+                      <h3>{m.name}</h3>
+                      {m.designation && <p className="team-meet__designation">{m.designation}</p>}
+                      {m.role && <p className="team-meet__role">{m.role}</p>}
+                      {m.bio && <p className="team-meet__bio">{m.bio}</p>}
+                      {m.focus && (
+                        <ul className="team-meet__tags" role="list">
+                          {m.focus.map((f) => (
+                            <li key={f}>{f}</li>
+                          ))}
+                        </ul>
+                      )}
+                      {phone && (
+                        <a className="team-meet__phone" href={`tel:${phone.tel}`}>
+                          <Icon name="arrow" /> Call {m.name} on {phone.display}
+                        </a>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
-            <p className="notice person-note">
-              <Icon name="info" />
-              <span>
-                To reach the team, email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> or use the{" "}
-                <a href="/contact/">contact form</a>. Portraits are placeholders until team photographs are supplied.
-              </span>
-            </p>
           </div>
         </section>
 
