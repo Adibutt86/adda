@@ -68,7 +68,7 @@ export default function Footer() {
                 <a href="/benefits/">Benefits of ADDA</a>
               </li>{" "}
               <li>
-                <a href="/projects/">Project Posts</a>
+                <a href="/projects/">Projects</a>
               </li>{" "}
               <li>
                 <a href="/contact/">Contact Us</a>

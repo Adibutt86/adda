@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Pic from "@/components/Pic";
+import ProjectGallery from "@/components/ProjectGallery";
 import PostCard from "@/components/PostCard";
 import { CtaBand, Icon, PageHero, PageStyles } from "@/components/company";
 import { POSTS, getPost, img } from "@/data/company";
@@ -23,7 +23,6 @@ export default async function PostPage({ params }: Props) {
 
   const index = POSTS.findIndex((p) => p.slug === post.slug);
   const more = [1, 2, 3].map((n) => POSTS[(index + n) % POSTS.length]);
-  const [lead, ...others] = post.gallery;
 
   return (
     <>
@@ -32,8 +31,8 @@ export default async function PostPage({ params }: Props) {
         <PageHero
           compact
           word="Blog"
-          crumbs={[{ label: "Project Posts", href: "/projects/" }, { label: post.title }]}
-          label="Project Posts"
+          crumbs={[{ label: "Projects", href: "/projects/" }, { label: post.title }]}
+          label="Projects"
           tagline={post.category}
           title={post.title}
           lead={post.lead}
@@ -41,16 +40,17 @@ export default async function PostPage({ params }: Props) {
           {post.status && <span className={`status status--${post.status}`}>{STATUS[post.status]}</span>}
         </PageHero>
 
-        <section className="section section--lg theme-dark" aria-label="Post">
+        <section className="section theme-dark project-stage" aria-label="Project photographs">
+          <div className="container project-reveal">
+            <ProjectGallery images={post.gallery.map((name) => img(name))} title={post.title} />
+          </div>
+        </section>
+
+        <section className="section section--lg theme-dark project-body" aria-label="Project details">
           <div className="container detail__grid">
             <div className="detail__main">
-              <figure className="post-figure">
-                <Pic image={img(lead)} sizes="(min-width: 1000px) 60vw, 100vw" eager />
-                <figcaption>{img(lead).alt}</figcaption>
-              </figure>
-
               {post.blocks.map((block) => (
-                <section className="detail-block" key={block.heading}>
+                <section className="detail-block project-reveal project-reveal--scroll" key={block.heading}>
                   <h2>{block.heading}</h2>
                   {block.paragraphs?.map((t, i) => (
                     <p key={i}>{t}</p>
@@ -67,22 +67,6 @@ export default async function PostPage({ params }: Props) {
                   )}
                 </section>
               ))}
-
-              {others.length > 0 && (
-                <section className="detail-block" aria-labelledby="photos-title">
-                  <h2 id="photos-title">More photographs</h2>
-                  <ul className="post-gallery" role="list">
-                    {others.map((name) => (
-                      <li key={name}>
-                        <figure>
-                          <Pic image={img(name)} sizes="(min-width: 1000px) 30vw, (min-width: 600px) 50vw, 100vw" />
-                          <figcaption>{img(name).alt}</figcaption>
-                        </figure>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              )}
             </div>
 
             <aside className="facts" aria-label="Key facts">
@@ -106,7 +90,7 @@ export default async function PostPage({ params }: Props) {
                   Talk to us
                 </a>
                 <a className="btn btn--outline btn--sm" href="/projects/">
-                  All project posts
+                  All projects
                 </a>
               </div>
             </aside>
@@ -118,7 +102,7 @@ export default async function PostPage({ params }: Props) {
             <div className="section-head">
               <div className="section-head__text">
                 <p className="eyebrow eyebrow--ruled">Keep reading</p>
-                <h2 id="more-title">More project posts</h2>
+                <h2 id="more-title">More projects</h2>
               </div>
             </div>
             <ul className="post-grid" role="list">

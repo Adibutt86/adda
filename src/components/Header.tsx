@@ -164,13 +164,15 @@ export default function Header() {
                         <svg aria-hidden="true"><use href="#i-arrow" /></svg>
                       </a>
                     </li>{" "}
+                    <li>
+                      <a className="dropdown__link" href="/projects/">
+                        <span className="sb sb--gold">Projects</span>
+                        <span className="dropdown__tag">From the site and factory.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
                   </ul>
                 </div>{" "}
-              </li>{" "}
-              <li>
-                <a className="primary-nav__link" href="/projects/">
-                  Project Posts
-                </a>
               </li>{" "}
               <li>
                 <a className="primary-nav__link" href="/difference/">
@@ -313,8 +315,8 @@ export default function Header() {
                 </a>
               </li>{" "}
               <li>
-                <a className="mobile-menu__link" href="/projects/">
-                  <span className="sb sb--pink">Project Posts</span>
+                <a className="mobile-menu__link mobile-menu__link--sub" href="/projects/">
+                  <span className="sb sb--gold">Projects</span>
                   <span className="dropdown__tag">From the site and factory.</span>
                 </a>
               </li>{" "}

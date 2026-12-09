@@ -4,7 +4,7 @@ import { CtaBand, Icon, PageHero, PageStyles } from "@/components/company";
 import { POSTS } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Project Posts | ADDA",
+  title: "Projects | ADDA",
   description:
     "Photographs and notes from ADDA's sites and factory, and the programmes shaping how we build: SPACE, the ICE Lab and LEAN & Green.",
 };
@@ -19,8 +19,8 @@ export default function ProjectsPage() {
       <main id="main">
         <PageHero
           word="Projects"
-          crumbs={[{ label: "Project Posts" }]}
-          label="Project Posts"
+          crumbs={[{ label: "Projects" }]}
+          label="Projects"
           tagline="From the site and the factory"
           title="How ADDA builds, in pictures and in practice."
           lead="Photographs and notes from our sites and factory, and the programmes shaping how we build."
@@ -45,7 +45,7 @@ export default function ProjectsPage() {
             <div className="section-head">
               <div className="section-head__text">
                 <p className="eyebrow eyebrow--ruled">On site and in the factory</p>
-                <h2 id="posts-title">Project posts</h2>
+                <h2 id="posts-title">Projects</h2>
               </div>
             </div>
             <PostCard post={featured} featured />

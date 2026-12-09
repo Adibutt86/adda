@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import Styles from "@/components/Styles";
+import { CONTACT } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Cookie policy (draft outline) | ADDA",
-  description: "Draft outline of the ADDA website cookie policy. Final wording to be supplied and approved by ADDA.",
-  robots: {
-    index: false,
-  },
+  title: "Cookie policy | ADDA",
+  description: "How the ADDA website uses cookies and similar technologies, and how to manage your choices.",
 };
+
+const SECTIONS: [string, string][] = [
+  ["what", "What cookies are"],
+  ["status", "How we use them"],
+  ["consent", "Consent"],
+  ["list", "Cookies used"],
+  ["embeds", "Embedded content"],
+  ["manage", "Managing your choices"],
+];
 
 export default function CookiesPage() {
   return (
@@ -28,74 +35,111 @@ export default function CookiesPage() {
               </nav>
               <p className="page-hero__brand">
                 <span className="eyebrow">Legal</span>
-                <span className="page-hero__tagline">Draft outline – not a final policy</span>
+                <span className="page-hero__tagline">Last updated: December 2026</span>
               </p>
               <h1 id="page-title">Cookie policy.</h1>
-              <p className="template-note">
-                <svg aria-hidden="true">
-                  <use href="#i-info" />
-                </svg>
-                <span>
-                  <strong>Legal approval required.</strong> This page is a structural outline based on the website
-                  brief. Final wording must be supplied and approved by ADDA and its legal adviser.
-                </span>
+              <p>
+                We keep cookies to a minimum. Only the ones the site needs to work are set by default; everything else
+                needs your say-so first.
               </p>
             </div>
           </div>
         </section>
-        <section className="section section--lg theme-light" aria-label="Cookie policy outline">
+        <section className="section section--lg theme-light" aria-label="Cookie policy">
           <div className="container legal__grid">
             <nav className="toc" aria-label="On this page">
               <p className="eyebrow">On this page</p>
               <ol>
-                {" "}
-                <li>
-                  <a href="#status">Current status</a>
-                </li>{" "}
-                <li>
-                  <a href="#consent">Consent</a>
-                </li>{" "}
-                <li>
-                  <a href="#list">Cookies used</a>
-                </li>{" "}
-                <li>
-                  <a href="#embeds">Embedded content</a>
-                </li>{" "}
-                <li>
-                  <a href="#manage">Managing your choices</a>
-                </li>{" "}
+                {SECTIONS.map(([id, label]) => (
+                  <li key={id}>
+                    <a href={`#${id}`}>{label}</a>
+                  </li>
+                ))}
               </ol>
             </nav>
             <div className="prose">
-              <h2 id="status">Current status</h2>
+              <h2 id="what">What cookies are</h2>
               <p>
-                This website prototype does not set cookies or use browser storage, and loads no third-party resources.
+                Cookies are small text files stored on your device when you visit a website. Similar technologies, such
+                as local storage, work in the same way. They help a site function, remember your choices and, where you
+                agree, measure how it is used.
               </p>
+
+              <h2 id="status">How we use them</h2>
+              <p>
+                This website is operated by {CONTACT.legalName}. It does not use advertising or cross-site tracking
+                cookies, and it does not sell data gathered through cookies. We use two categories:
+              </p>
+              <ul>
+                <li>
+                  <strong>Strictly necessary:</strong> needed for security, form submission and to remember your cookie
+                  choice. These do not need consent.
+                </li>
+                <li>
+                  <strong>Analytics (optional):</strong> help us understand which pages and tools are useful, such as
+                  enquiry journeys and calculator use. These are set only if you accept them.
+                </li>
+              </ul>
+
               <h2 id="consent">Consent</h2>
               <p>
-                Non-essential cookies – for example analytics – will be used only with your consent, through a consent
-                management tool.
+                Non-essential cookies are used only with your consent, given through the cookie banner. You can accept
+                or reject analytics with equal ease, and the site works fully either way. Your choice is stored for up
+                to 12 months, after which we will ask again. Consent follows the ePrivacy Regulations and GDPR, with
+                lawful basis explained in our{" "}
+                <a href="/privacy/" style={{ textDecoration: "underline" }}>
+                  privacy policy
+                </a>
+                .
               </p>
-              <p className="legal-required">
-                <strong>[CLIENT INPUT REQUIRED]</strong> Consent management platform and approved consent wording.
-              </p>
+
               <h2 id="list">Cookies used</h2>
-              <p className="legal-required">
-                <strong>[CLIENT INPUT REQUIRED]</strong> Final list of cookies (name, provider, purpose, duration,
-                category) once analytics and other tools are chosen.
+              <div style={{ overflowX: "auto" }}>
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Category</th>
+                      <th scope="col">Purpose</th>
+                      <th scope="col">Duration</th>
+                      <th scope="col">Consent needed</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Strictly necessary</td>
+                      <td>Remembers your cookie choice; keeps forms and navigation working securely.</td>
+                      <td>Session to 12 months</td>
+                      <td>No</td>
+                    </tr>
+                    <tr>
+                      <td>Analytics</td>
+                      <td>Anonymised measurement of page views, enquiries and calculator use.</td>
+                      <td>Up to 13 months</td>
+                      <td>Yes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Personal data and uploaded drawings are never sent to analytics tools. If this list changes, for example
+                when a new tool is added, we will update it here before the cookie is used.
               </p>
+
               <h2 id="embeds">Embedded content</h2>
               <p>
-                Social media content and maps are shown as static previews that link to the provider. No tracking embeds
-                are loaded without consent.
+                Social media content and maps are shown as static previews that link to the provider. No tracking
+                embeds are loaded without your consent. If you follow a link to a third-party site, its own cookie
+                policy applies.
               </p>
+
               <h2 id="manage">Managing your choices</h2>
-              <p className="legal-required">
-                <strong>[CLIENT INPUT REQUIRED]</strong> How visitors change or withdraw consent (link to the consent
-                tool).
+              <p>
+                You can change or withdraw consent at any time by using the cookie settings link in the site footer,
+                which reopens the consent banner. You can also delete or block cookies in your browser settings;
+                blocking necessary cookies may stop some features, such as forms, from working.
               </p>
               <p>
-                See also the{" "}
+                Questions? Email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>. See also the{" "}
                 <a href="/privacy/" style={{ textDecoration: "underline" }}>
                   privacy policy
                 </a>

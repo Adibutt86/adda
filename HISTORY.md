@@ -8,8 +8,8 @@ A record of the work on the Next.js version. Add new entries at the top of the l
 
 **Client updates: new pages, navigation, homepage photos** (branch `client-updates`)
 - Checkpoint before any edit: git tag `pre-client-updates` (commit `1537026`) and an outside copy in `c:\adda\backups\` (`.bundle` and `.zip`).
-- New pages: About Us (`/about/`), Team (`/about/team/`), Project Posts (`/projects/` and 7 posts, with the three programmes grouped under their own heading), Benefits of ADDA (`/benefits/`), Contact Us (`/contact/`).
-- Header: Home, About Us (dropdown with Team and Benefits of ADDA), Project Posts, Difference, Contact Us, and an Explore dropdown that holds the other nine existing pages. Mobile menu and footer updated to match.
+- New pages: About Us (`/about/`), Team (`/about/team/`), Projects (`/projects/` and 7 posts, with the three programmes grouped under their own heading), Benefits of ADDA (`/benefits/`), Contact Us (`/contact/`).
+- Header: Home, About Us (dropdown with Team, Benefits of ADDA and Projects), Difference, Contact Us, and an Explore dropdown that holds the other nine existing pages. Mobile menu and footer updated to match.
 - Content comes from the PDFs and the ADDA Build letterhead in `raw/`. The page text is in `src/data/company.ts`.
 - Photos from `raw/projects-images` were resized into `public/assets/img/projects/` (blog) and `public/assets/img/home/` (homepage: 9 concept images replaced, served by next/image).
 - Contact form: validates in the browser and on the server. To send email, set `RESEND_API_KEY` and `CONTACT_FROM` (and optionally `CONTACT_TO`) on the host. Until then the form offers a ready-written email instead.

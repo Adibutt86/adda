@@ -13,7 +13,7 @@ export function initNavState() {
   const selector = '.primary-nav a[href], .dropdown a[href], .header-actions a.header-link[href], .mobile-menu a[href], .footer-list a[href]';
   document.querySelectorAll(selector).forEach((link) => {
     const target = pagePath(new URL(link.getAttribute('href'), window.location.href).pathname);
-    // exact page → "page"; a page inside the section (/about/team/ → About Us, a blog post → Project Posts) → "true"
+    // exact page → "page"; a page inside the section (/about/team/ → About Us, a blog post → Projects) → "true"
     if (target === current) link.setAttribute('aria-current', 'page');
     else if (target === section && section !== '/') link.setAttribute('aria-current', 'true');
   });

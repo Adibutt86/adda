@@ -1,20 +1,25 @@
 import type { Metadata } from "next";
 import Pic from "@/components/Pic";
 import { CtaBand, Icon, PageHero, PageStyles } from "@/components/company";
-import { CONTACT, img } from "@/data/company";
+import { CONTACT, TEAM, img } from "@/data/company";
+import type { TeamMember } from "@/data/company";
 
 export const metadata: Metadata = {
   title: "Team | ADDA",
   description: "The people behind ADDA, and who to call about your project.",
 };
 
-function Avatar() {
+function Portrait({ member }: { member: TeamMember }) {
   return (
-    <span className="person-card__photo" aria-hidden="true">
-      <svg viewBox="0 0 120 150" focusable="false">
-        <circle cx="60" cy="52" r="26" />
-        <path d="M10 150c0-34 22-56 50-56s50 22 50 56z" />
-      </svg>
+    <span className="person-card__photo" aria-hidden={member.photo ? undefined : "true"}>
+      {member.photo ? (
+        <Pic image={img(member.photo)} sizes="(min-width: 1000px) 25vw, (min-width: 640px) 45vw, 100vw" />
+      ) : (
+        <svg viewBox="0 0 120 150" focusable="false">
+          <circle cx="60" cy="52" r="26" />
+          <path d="M10 150c0-34 22-56 50-56s50 22 50 56z" />
+        </svg>
+      )}
     </span>
   );
 }
@@ -52,8 +57,8 @@ export default function TeamPage() {
                 <span>The quickest way to reach us is by phone or email.</span>
               </p>
               <div className="btn-row">
-                <a className="btn btn--primary" href="#talk-title">
-                  Call the team <Icon name="arrow" />
+                <a className="btn btn--primary" href="#team-title">
+                  Meet the team <Icon name="arrow" />
                 </a>
                 <a className="btn btn--outline" href="/about/#values">
                   Our values
@@ -63,32 +68,25 @@ export default function TeamPage() {
           </div>
         </section>
 
-        <section className="section section--lg theme-silver" aria-labelledby="talk-title">
+        <section className="section section--lg theme-silver" aria-labelledby="team-title">
           <div className="container">
             <div className="section-head">
               <div className="section-head__text">
                 <p className="eyebrow">Meet the team</p>
-                <h2 id="talk-title">Call Adrian or Damien.</h2>
-                <p className="lead">Speak to us directly about your development, specification or future home.</p>
+                <h2 id="team-title">The people behind ADDA.</h2>
+                <p className="lead">Each member of the team, and the part they play in bringing your project to life.</p>
               </div>
             </div>
             <ul className="person-grid" role="list">
-              {CONTACT.phones.map((p) => (
-                <li className="person-card" key={p.name}>
-                  <Avatar />
+              {TEAM.map((m) => (
+                <li className="person-card" key={m.name}>
+                  <Portrait member={m} />
                   <div className="person-card__body">
-                    <h3>{p.name}</h3>
-                    <a className="person-card__link" href={`tel:${p.tel}`}>
-                      {p.display}
-                    </a>
-                    <div className="person-card__actions">
-                      <a className="btn btn--primary btn--sm" href={`tel:${p.tel}`}>
-                        Call {p.name}
-                      </a>
-                      <a className="btn btn--outline btn--sm" href="/contact/">
-                        Send a message
-                      </a>
-                    </div>
+                    <h3>{m.name}</h3>
+                    <p className={`person-card__designation${m.designation ? "" : " is-empty"}`}>
+                      {m.designation ?? "Designation to be added"}
+                    </p>
+                    <p className={`person-card__role${m.role ? "" : " is-empty"}`}>{m.role ?? "Role to be added"}</p>
                   </div>
                 </li>
               ))}
@@ -96,8 +94,8 @@ export default function TeamPage() {
             <p className="notice person-note">
               <Icon name="info" />
               <span>
-                Or email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>. The portraits shown are placeholders until
-                team photographs are supplied.
+                To reach the team, email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> or use the{" "}
+                <a href="/contact/">contact form</a>. Portraits are placeholders until team photographs are supplied.
               </span>
             </p>
           </div>

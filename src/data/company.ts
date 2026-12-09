@@ -22,6 +22,24 @@ export const CONTACT = {
   mapQuery: "H18 WF89, Aghaclogha, Tydavnet, Co. Monaghan, Ireland",
 } as const;
 
+// ---------------------------------------------------------------------------
+// Team – one entry per person. Add a line to show another card on /about/team/.
+// The sources give first names only (from the letterhead), so designation and
+// role are left blank and show as "to be added" until the client confirms them.
+// photo: optional name of an image from the photo list; without one a placeholder portrait is shown.
+// ---------------------------------------------------------------------------
+export type TeamMember = {
+  name: string;
+  designation?: string;
+  role?: string;
+  photo?: ImageName;
+};
+
+export const TEAM: TeamMember[] = [
+  { name: "Adrian" },
+  { name: "Damien" },
+];
+
 export const MAP_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(CONTACT.mapQuery)}&output=embed`;
 export const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.mapQuery)}`;
 

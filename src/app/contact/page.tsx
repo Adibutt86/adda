@@ -92,8 +92,8 @@ export default function ContactPage() {
         <CtaBand
           eyebrow="Before you write"
           title="Explore how ADDA builds."
-          lead="See our project posts, or read about the benefits of building with ADDA."
-          primary={{ label: "Project posts", href: "/projects/" }}
+          lead="See our projects, or read about the benefits of building with ADDA."
+          primary={{ label: "Projects", href: "/projects/" }}
           secondary={{ label: "Benefits of ADDA", href: "/benefits/" }}
         />
       </main>
