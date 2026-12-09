@@ -15,9 +15,14 @@ const BUILT_PAGES = new Set([
   // Detail pages (tools/build_details.py) – products, plus template previews
   '/tek/wall-panels/', '/tek/roof-trusses/', '/tek/posi-joists/',
   '/build/design-name/', '/ice/innovation-project/', '/done/project-name/', '/now/article-name/',
+  // Company pages (About, Team, Project Blog, Benefits, Contact)
+  '/about/', '/about/team/', '/projects/', '/benefits/', '/contact/',
   // Legal
   '/privacy/', '/cookies/', '/accessibility/',
 ]);
+
+// Whole sections whose detail pages are all built (project blog posts)
+const BUILT_PREFIXES = ['/projects/'];
 
 const DETAIL_NAMES = {
   build: 'House design',
@@ -112,7 +117,7 @@ export function initRouteGuard() {
     const url = new URL(link.getAttribute('href'), document.baseURI);
     if (url.origin !== window.location.origin) return; // external links behave normally
     const path = pagePath(url.pathname);
-    if (BUILT_PAGES.has(path)) return; // built pages & in-page anchors
+    if (BUILT_PAGES.has(path) || BUILT_PREFIXES.some((prefix) => path.startsWith(prefix))) return; // built pages & in-page anchors
 
     event.preventDefault();
     opener = link;

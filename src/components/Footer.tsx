@@ -54,6 +54,29 @@ export default function Footer() {
           </div>
           <details className="footer-group" open data-footer-group="">
             <summary>
+              <span className="footer-title">Company</span>
+            </summary>
+            <ul className="footer-list" role="list">
+              {" "}
+              <li>
+                <a href="/about/">About Us</a>
+              </li>{" "}
+              <li>
+                <a href="/about/team/">Team</a>
+              </li>{" "}
+              <li>
+                <a href="/benefits/">Benefits of ADDA</a>
+              </li>{" "}
+              <li>
+                <a href="/projects/">Project Posts</a>
+              </li>{" "}
+              <li>
+                <a href="/contact/">Contact Us</a>
+              </li>{" "}
+            </ul>
+          </details>
+          <details className="footer-group" open data-footer-group="">
+            <summary>
               <span className="footer-title">Explore</span>
             </summary>
             <ul className="footer-list" role="list">
@@ -138,7 +161,20 @@ export default function Footer() {
               <address>
                 {" "}
                 <p className="footer-title">Contact</p>{" "}
-                <span className="pending-tag">{"Address, phone & email – client input required"}</span>{" "}
+                <span className="footer-address">
+                  Aghaclogha, Tydavnet,
+                  <br />
+                  Co. Monaghan, H18 WF89
+                </span>
+                <a className="footer-address__link" href="mailto:info@addabuild.ie">
+                  info@addabuild.ie
+                </a>
+                <a className="footer-address__link" href="tel:+353862657026">
+                  Adrian +353 86 265 7026
+                </a>
+                <a className="footer-address__link" href="tel:+353862105245">
+                  Damien +353 86 210 5245
+                </a>{" "}
               </address>{" "}
               <a className="link-arrow" href="/ask/">
                 Request a consultation{" "}

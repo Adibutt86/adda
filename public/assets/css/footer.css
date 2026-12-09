@@ -26,7 +26,7 @@
 }
 @media (min-width: 900px) {
   .footer-main {
-    grid-template-columns: 1.4fr repeat(3, 1fr);
+    grid-template-columns: 1.3fr repeat(4, 1fr);
     gap: var(--sp-6);
   }
 }
@@ -142,3 +142,14 @@
   .footer-group summary { pointer-events: none; list-style: none; }
   .footer-group summary::-webkit-details-marker { display: none; }
 }
+
+/* Contact details in the footer (from the ADDA Build letterhead) */
+.footer-address { display: block; color: var(--adda-silver); }
+.footer-address__link {
+  display: block;
+  padding-block: 0.15rem;
+  color: var(--adda-silver);
+  overflow-wrap: anywhere;
+}
+.footer-address__link:hover { color: var(--adda-white); text-decoration: underline; text-decoration-color: var(--adda-pink); text-underline-offset: 4px; }
+.footer-address > .footer-address { margin-bottom: var(--sp-2); }

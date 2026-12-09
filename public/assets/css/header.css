@@ -290,3 +290,32 @@
   body { padding-bottom: var(--sticky-cta-h); }
 }
 .header-link[aria-current] { color: var(--adda-white); box-shadow: inset 0 -3px 0 var(--adda-pink); }
+
+/* ==========================================================================
+   Company navigation (About Us split dropdown, Explore menu, mobile sub-link)
+   Added for the About / Team / Project Blog / Benefits / Contact pages.
+   ========================================================================== */
+.primary-nav__link, .header-link { white-space: nowrap; }
+.primary-nav__link svg { flex: none; }
+.primary-nav { flex: none; }
+.has-dropdown--split { display: flex; align-items: center; }
+.primary-nav__link--split { padding-right: 0.2rem; }
+.primary-nav__link--split::after { right: 0.2rem; }
+.primary-nav__chevron { padding: 0 0.5rem 0 0.15rem; }
+.primary-nav__chevron::after { display: none; }
+.dropdown--narrow { width: 19rem; }
+.mobile-menu__link--sub,
+.mobile-menu__link--sub[aria-current] { padding-left: var(--sp-5); }
+.mobile-menu__link--sub .sb { font-size: 1.125rem; }
+
+/* Eleven items need a little less room each between 1200px and 1399px */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .primary-nav__list { gap: 0; }
+  .primary-nav__link { padding: 0 0.4rem; font-size: 0.8125rem; letter-spacing: 0.02em; }
+  .primary-nav__link::after { left: 0.4rem; right: 0.4rem; }
+  .primary-nav__link--split::after { right: 0.2rem; }
+  .primary-nav__chevron { padding: 0 0.35rem 0 0.1rem; }
+  .header-link { padding: 0 0.4rem; font-size: 0.8125rem; letter-spacing: 0.02em; }
+  .header-actions .btn { padding-inline: 0.85rem; }
+  .site-header__inner { gap: var(--sp-2); }
+}

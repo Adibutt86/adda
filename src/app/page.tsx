@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Styles from "@/components/Styles";
 
@@ -112,15 +113,7 @@ export default function HomePage() {
                   {" "}
                   <div className="media">
                     {" "}
-                    <img
-                      src="/assets/img/concept/concept-panel-production.webp"
-                      width="500"
-                      height="170"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): timber-frame panel on an automated production line"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
+                    <Image src="/assets/img/home/home-developers.webp" width={1600} height={640} sizes="(min-width: 900px) 33vw, 100vw" alt="Aerial view of a housing development under construction, with a timber frame building going up beside finished homes" />{" "}
                   </div>
                   <div className="audience-card__body">
                     {" "}
@@ -146,15 +139,7 @@ export default function HomePage() {
                   {" "}
                   <div className="media">
                     {" "}
-                    <img
-                      src="/assets/img/concept/concept-cad-design.webp"
-                      width="500"
-                      height="170"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): timber-frame wall drawing on a digital design screen"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
+                    <Image src="/assets/img/home/home-architects.webp" width={1600} height={640} sizes="(min-width: 900px) 33vw, 100vw" alt="A finished arched timber truss in the ADDA workshop" />{" "}
                   </div>
                   <div className="audience-card__body">
                     {" "}
@@ -179,15 +164,7 @@ export default function HomePage() {
                   {" "}
                   <div className="media">
                     {" "}
-                    <img
-                      src="/assets/img/concept/concept-home-exterior.webp"
-                      width="853"
-                      height="235"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): contemporary timber-clad home at dusk"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
+                    <Image src="/assets/img/home/home-homeowners.webp" width={1600} height={640} sizes="(min-width: 900px) 33vw, 100vw" alt="The arched roof frame of a timber frame building in evening light" />{" "}
                   </div>
                   <div className="audience-card__body">
                     {" "}
@@ -259,15 +236,7 @@ export default function HomePage() {
                 <div className="hc-plate" data-hc-plate="">
                   <figure className="media hc-plate__media" data-hc-plate-media="">
                     {" "}
-                    <img
-                      src="/assets/img/concept/concept-cad-design.webp"
-                      width="500"
-                      height="170"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): timber-frame wall drawing on a digital design screen"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
+                    <Image src="/assets/img/home/home-design-plate.webp" width={1600} height={533} sizes="(min-width: 1000px) 50vw, 100vw" alt="A timber wall frame laid out on the workshop table" />{" "}
                   </figure>
                   <div className="hc-plate__card hc-plate__card--drawing" data-hc-plate-card="" aria-hidden="true">
                     {" "}
@@ -355,15 +324,7 @@ export default function HomePage() {
                 <div className="hc-plate" data-hc-plate="">
                   <figure className="media hc-plate__media" data-hc-plate-media="">
                     {" "}
-                    <img
-                      src="/assets/img/concept/concept-panel-production.webp"
-                      width="500"
-                      height="170"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): timber-frame panel on an automated production line"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
+                    <Image src="/assets/img/home/home-factory-plate.webp" width={1600} height={533} sizes="(min-width: 1000px) 50vw, 100vw" alt="Stacked, wrapped timber frame wall panels" />{" "}
                   </figure>
                   <div className="hc-plate__card hc-plate__card--flow" data-hc-plate-card="">
                     <ol role="list">
@@ -388,15 +349,7 @@ export default function HomePage() {
         <figure className="hc-band" data-hc-band="">
           <div className="hc-band__frame" data-hc-shutter="">
             {" "}
-            <img
-              src="/assets/img/concept/concept-wall-panels-factory.webp"
-              width="1492"
-              height="274"
-              loading="lazy"
-              decoding="async"
-              alt="Concept image (not an ADDA facility): timber-frame wall panels in a manufacturing hall"
-              data-hc-shutter-img=""
-            />{" "}
+            <Image src="/assets/img/home/home-band-aerial.webp" width={1400} height={788} sizes="100vw" alt="Aerial view of a housing development: finished homes beside timber frame buildings under construction" data-hc-shutter-img="" />{" "}
           </div>
           <figcaption className="container hc-band__caption">
             <p className="hc-band__promise">
@@ -412,7 +365,6 @@ export default function HomePage() {
               </span>{" "}
             </p>
           </figcaption>{" "}
-          <span className="concept-label">Concept image</span>{" "}
         </figure>
         {/* 5. HOW IT WORKS – horizontal journey on desktop (Motion Lab scene 3) == */}
         <section
@@ -585,15 +537,7 @@ export default function HomePage() {
                   <div className="hc-journey__visual hc-journey__visual--reveal" data-hc-jreveal="">
                     <figure className="media hc-journey__photo">
                       {" "}
-                      <img
-                        src="/assets/img/concept/concept-home-exterior.webp"
-                        width="853"
-                        height="235"
-                        loading="lazy"
-                        decoding="async"
-                        alt="Concept image (not an ADDA project): contemporary timber-clad home at dusk"
-                      />{" "}
-                      <span className="concept-label">Concept image</span>{" "}
+                      <Image src="/assets/img/home/home-journey.webp" width={1600} height={615} sizes="(min-width: 900px) 45vw, 100vw" alt="Aerial view of terraced houses with new roofs on a housing development" />{" "}
                     </figure>
                   </div>{" "}
                 </li>{" "}
@@ -1180,28 +1124,11 @@ export default function HomePage() {
           <div className="container hc-ice__cinema">
             <figure className="media hc-ice__frame hc-ice__frame--a" data-hc-ice-shutter="">
               {" "}
-              <img
-                src="/assets/img/concept/concept-automation.webp"
-                width="756"
-                height="224"
-                loading="lazy"
-                decoding="async"
-                alt="Concept image (not an ADDA facility): automated timber-frame manufacturing equipment"
-                data-hc-ice-img=""
-              />{" "}
-              <span className="concept-label">Concept image</span>{" "}
+              <Image src="/assets/img/home/home-ice-a.webp" width={1600} height={473} sizes="(min-width: 1000px) 60vw, 100vw" alt="A Uni-Roll 750 machine in the ADDA workshop" data-hc-ice-img="" />{" "}
             </figure>
             <figure className="media hc-ice__frame hc-ice__frame--b" data-hc-ice-depth="">
               {" "}
-              <img
-                src="/assets/img/concept/concept-engineers.webp"
-                width="756"
-                height="224"
-                loading="lazy"
-                decoding="async"
-                alt="Concept image (not ADDA staff): two engineers reviewing a digital production screen"
-              />{" "}
-              <span className="concept-label">Concept image</span>{" "}
+              <Image src="/assets/img/home/home-ice-b.webp" width={1600} height={473} sizes="(min-width: 1000px) 60vw, 100vw" alt="A roof truss standing in the ADDA workshop bay" />{" "}
             </figure>
             <div className="hc-ice__status" aria-hidden="true">
               <span className="ice__status-dot" />

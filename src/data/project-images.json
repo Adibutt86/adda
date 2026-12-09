@@ -1,0 +1,187 @@
+{
+ "aerial-site-overview": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "truss-jig-workshop": {
+  "w": 900,
+  "h": 1200,
+  "s": 450
+ },
+ "curved-truss-delivery": {
+  "w": 900,
+  "h": 1200,
+  "s": 450
+ },
+ "crane-terrace-site": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "team-group": {
+  "w": 900,
+  "h": 1200,
+  "s": 450
+ },
+ "truss-assembly-jig": {
+  "w": 900,
+  "h": 1200,
+  "s": 450
+ },
+ "arch-truss-display": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "aerial-roof-panels": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "aerial-frame-crane": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "aerial-houses-crane": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "aerial-development": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "aerial-terraces": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "delivery-crane-lift": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "joist-machine-close": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "crane-lift-terrace": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "crane-roof-timbers": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "terrace-roof-trusses": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "delivery-lorry-portrait": {
+  "w": 738,
+  "h": 1600,
+  "s": 450
+ },
+ "artic-lorry-load": {
+  "w": 900,
+  "h": 1600,
+  "s": 450
+ },
+ "crane-timber-frame-portrait": {
+  "w": 900,
+  "h": 1600,
+  "s": 450
+ },
+ "aerial-roof-lines": {
+  "w": 1400,
+  "h": 788,
+  "s": 700
+ },
+ "adda-build-sign-terrace": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "adda-build-sign-road": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "wall-frame-table": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "wall-frame-osb": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "joist-machine-workshop": {
+  "w": 1400,
+  "h": 1068,
+  "s": 700
+ },
+ "roof-truss-workshop": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "wall-panels-wrapped": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "wall-panel-stack": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "roof-truss-bay": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "floor-joist-bundle": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "delivery-lorry-site": {
+  "w": 900,
+  "h": 1600,
+  "s": 450
+ },
+ "factory-yard": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "barrel-roof-house": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "barrel-roof-interior": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "barrel-roof-evening": {
+  "w": 1400,
+  "h": 1050,
+  "s": 700
+ },
+ "frame-going-up-portrait": {
+  "w": 900,
+  "h": 1600,
+  "s": 450
+ }
+}

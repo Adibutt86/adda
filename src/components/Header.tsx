@@ -127,23 +127,49 @@ export default function Header() {
             <ul className="primary-nav__list" role="list">
               {" "}
               <li>
-                <a className="primary-nav__link" href="/build/">
-                  Build
+                <a className="primary-nav__link" href="/">
+                  Home
                 </a>
               </li>{" "}
-              <li>
-                <a className="primary-nav__link" href="/nomics/">
-                  Nomics
-                </a>
+              <li className="has-dropdown has-dropdown--split" data-dropdown="">
+                {" "}
+                <a className="primary-nav__link primary-nav__link--split" href="/about/">
+                  About Us
+                </a>{" "}
+                <button
+                  className="primary-nav__link primary-nav__chevron"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="about-menu"
+                  aria-label="About Us submenu"
+                >
+                  <svg aria-hidden="true">
+                    <use href="#i-chevron" />
+                  </svg>
+                </button>{" "}
+                <div className="dropdown dropdown--narrow" id="about-menu" hidden>
+                  <ul className="dropdown__list" role="list">
+                    {" "}
+                    <li>
+                      <a className="dropdown__link" href="/about/team/">
+                        <span className="sb sb--gold">Team</span>
+                        <span className="dropdown__tag">The people behind ADDA.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                    <li>
+                      <a className="dropdown__link" href="/benefits/">
+                        <span className="sb sb--pink">Benefits of ADDA</span>
+                        <span className="dropdown__tag">Why build with ADDA.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                  </ul>
+                </div>{" "}
               </li>{" "}
               <li>
-                <a className="primary-nav__link" href="/ice/">
-                  Ice
-                </a>
-              </li>{" "}
-              <li>
-                <a className="primary-nav__link" href="/tek/">
-                  Tek
+                <a className="primary-nav__link" href="/projects/">
+                  Project Posts
                 </a>
               </li>{" "}
               <li>
@@ -151,11 +177,16 @@ export default function Header() {
                   Difference
                 </a>
               </li>{" "}
+              <li>
+                <a className="primary-nav__link" href="/contact/">
+                  Contact Us
+                </a>
+              </li>{" "}
               <li className="has-dropdown" data-dropdown="">
                 {" "}
                 <button className="primary-nav__link" type="button" aria-expanded="false" aria-controls="more-menu">
                   {" "}
-                  More{" "}
+                  Explore{" "}
                   <svg aria-hidden="true">
                     <use href="#i-chevron" />
                   </svg>{" "}
@@ -164,30 +195,52 @@ export default function Header() {
                   <ul className="dropdown__list" role="list">
                     {" "}
                     <li>
+                      <a className="dropdown__link" href="/build/">
+                        <span className="sb sb--pink">Build</span>
+                        <span className="dropdown__tag">Bring your vision to life.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                    <li>
+                      <a className="dropdown__link" href="/nomics/">
+                        <span className="sb sb--gold">Nomics</span>
+                        <span className="dropdown__tag">The economics of building smarter.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                    <li>
+                      <a className="dropdown__link" href="/ice/">
+                        <span className="sb sb--pink">Ice</span>
+                        <span className="dropdown__tag">Engineering the future.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                    <li>
+                      <a className="dropdown__link" href="/tek/">
+                        <span className="sb sb--gold">Tek</span>
+                        <span className="dropdown__tag">Technology meets construction.</span>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                      </a>
+                    </li>{" "}
+                    <li>
                       <a className="dropdown__link" href="/qual/">
                         <span className="sb sb--pink">Qual</span>
                         <span className="dropdown__tag">Excellence you can measure.</span>
-                        <svg aria-hidden="true">
-                          <use href="#i-arrow" />
-                        </svg>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
                       </a>
                     </li>{" "}
                     <li>
                       <a className="dropdown__link" href="/done/">
                         <span className="sb sb--gold">Done</span>
                         <span className="dropdown__tag">The proof is in the projects.</span>
-                        <svg aria-hidden="true">
-                          <use href="#i-arrow" />
-                        </svg>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
                       </a>
                     </li>{" "}
                     <li>
                       <a className="dropdown__link" href="/now/">
                         <span className="sb sb--pink">Now</span>
                         <span className="dropdown__tag">Shaping tomorrow, today.</span>
-                        <svg aria-hidden="true">
-                          <use href="#i-arrow" />
-                        </svg>
+                        <svg aria-hidden="true"><use href="#i-arrow" /></svg>
                       </a>
                     </li>{" "}
                   </ul>
@@ -232,6 +285,54 @@ export default function Header() {
       <div className="mobile-menu" id="mobile-menu" hidden data-mobile-menu="">
         <div className="container mobile-menu__inner">
           <div className="mobile-menu__group">
+            <p className="eyebrow mobile-menu__label">Company</p>
+            <ul className="mobile-menu__list" role="list">
+              {" "}
+              <li>
+                <a className="mobile-menu__link" href="/">
+                  <span className="sb sb--pink">Home</span>
+                  <span className="dropdown__tag">Back to the start.</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link" href="/about/">
+                  <span className="sb sb--gold">About Us</span>
+                  <span className="dropdown__tag">Who we are.</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link mobile-menu__link--sub" href="/about/team/">
+                  <span className="sb sb--gold">Team</span>
+                  <span className="dropdown__tag">The people behind ADDA.</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link mobile-menu__link--sub" href="/benefits/">
+                  <span className="sb sb--gold">Benefits of ADDA</span>
+                  <span className="dropdown__tag">Why build with ADDA.</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link" href="/projects/">
+                  <span className="sb sb--pink">Project Posts</span>
+                  <span className="dropdown__tag">From the site and factory.</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link" href="/difference/">
+                  <span className="sb sb--pink">Difference</span>
+                  <span className="dropdown__tag">Why build any other way?</span>
+                </a>
+              </li>{" "}
+              <li>
+                <a className="mobile-menu__link" href="/contact/">
+                  <span className="sb sb--pink">Contact Us</span>
+                  <span className="dropdown__tag">Get in touch.</span>
+                </a>
+              </li>{" "}
+            </ul>
+          </div>
+          <div className="mobile-menu__group">
             <p className="eyebrow mobile-menu__label">Explore ADDA</p>
             <ul className="mobile-menu__list" role="list">
               {" "}
@@ -257,12 +358,6 @@ export default function Header() {
                 <a className="mobile-menu__link" href="/tek/">
                   <span className="sb sb--gold">Tek</span>
                   <span className="dropdown__tag">Technology meets construction.</span>
-                </a>
-              </li>{" "}
-              <li>
-                <a className="mobile-menu__link" href="/difference/">
-                  <span className="sb sb--pink">Difference</span>
-                  <span className="dropdown__tag">Why build any other way?</span>
                 </a>
               </li>{" "}
               <li>
