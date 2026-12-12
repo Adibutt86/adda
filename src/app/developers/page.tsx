@@ -102,8 +102,8 @@ export default function DevelopersPage() {
                 </span>{" "}
                 <div className="process-step__body">
                   {" "}
-                  <span className="sb-tag">ADDA-BUILD</span> <h3>Upload plans</h3>
-                  <p>Add your PDF drawings to your project.</p>
+                  <span className="sb-tag">ADDA-BUILD</span> <h3>Describe your project</h3>
+                  <p>Add your units, county and requirements.</p>
                 </div>{" "}
               </li>{" "}
               <li className="process-step">
@@ -171,7 +171,7 @@ export default function DevelopersPage() {
                 </span>{" "}
                 <h3>Configure a development</h3>
                 <p>
-                  Set out units, site county, target date and requirements in ADDA-BUILD, and upload your plans.
+                  Set out units, site county, target date and requirements in ADDA-BUILD.
                 </p>{" "}
               </li>{" "}
               <li className="value-item">
@@ -283,8 +283,7 @@ export default function DevelopersPage() {
                 <summary>Can I configure several house types?</summary>
                 <div className="accordion__body">
                   <p>
-                    At launch you can describe your development – units, county, target date and requirements – and
-                    upload plans. Multi-unit schedules are planned for a later phase.
+                    At launch you can describe your development – units, county, target date and requirements. Multi-unit schedules are planned for a later phase.
                   </p>
                 </div>
               </details>

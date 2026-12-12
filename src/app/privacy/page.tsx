@@ -13,7 +13,6 @@ const SECTIONS: [string, string][] = [
   ["collect", "Information we collect"],
   ["use", "How we use it and our lawful bases"],
   ["sharing", "Who we share it with"],
-  ["files", "Uploaded files"],
   ["analytics", "Analytics"],
   ["retention", "How long we keep it"],
   ["rights", "Your rights"],
@@ -80,11 +79,11 @@ export default function PrivacyPage() {
               <ul>
                 <li>
                   <strong>Enquiries (ADDA-ASK):</strong> name, email, optional phone and company, audience, project
-                  county, number of units, project stage, target date, your message and optional PDF plans.
+                  county, number of units, project stage, target date and your message.
                 </li>
                 <li>
-                  <strong>Project intake (ADDA-BUILD):</strong> audience, project type, starting point, optional PDF
-                  plans, site county, units, target date, requirements and contact details.
+                  <strong>Project intake (ADDA-BUILD):</strong> audience, project type, starting point,
+                  site county, units, target date, requirements and contact details.
                 </li>
                 <li>
                   <strong>Newsletter (ADDA-NOW):</strong> email address, with your marketing consent.
@@ -134,18 +133,10 @@ export default function PrivacyPage() {
                 decisions or standard contractual clauses to protect your data.
               </p>
 
-              <h2 id="files">Uploaded files</h2>
-              <p>
-                Drawings and plans uploaded through the website are held in private storage. Access is limited to
-                authorised ADDA staff who need them to respond to your enquiry or deliver your project. Files are
-                checked on upload, never published and never sent to analytics tools. Please do not upload anything
-                other than project plans.
-              </p>
-
               <h2 id="analytics">Analytics</h2>
               <p>
                 With your consent, we use analytics to measure journeys such as enquiries and calculator use, so we can
-                improve the site. Personal data and uploaded drawings are never sent to analytics tools. If you decline,
+                improve the site. Personal data is never sent to analytics tools. If you decline,
                 no analytics cookies are set. See our{" "}
                 <a href="/cookies/" style={{ textDecoration: "underline" }}>
                   cookie policy
@@ -159,7 +150,7 @@ export default function PrivacyPage() {
                   <strong>Enquiries that do not proceed:</strong> up to 24 months after our last contact.
                 </li>
                 <li>
-                  <strong>Project records and uploaded files:</strong> for the life of the project and then up to 7
+                  <strong>Project records:</strong> for the life of the project and then up to 7
                   years, to meet contractual, tax and building-regulation obligations.
                 </li>
                 <li>
@@ -192,7 +183,7 @@ export default function PrivacyPage() {
 
               <h2 id="security">Security</h2>
               <p>
-                We protect personal data with HTTPS encryption, secure uploads with file checks, private storage,
+                We protect personal data with HTTPS encryption, private storage,
                 least-privilege access, secure sessions, audit logs and backups. No system is completely secure, but we
                 review these measures and act promptly on any incident, notifying you and the regulator where required.
               </p>

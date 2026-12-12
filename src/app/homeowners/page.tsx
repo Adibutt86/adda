@@ -89,7 +89,7 @@ export default function HomeownersPage() {
                 <div className="process-step__body">
                   {" "}
                   <span className="sb-tag">ADDA-BUILD</span> <h3>Browse designs</h3>
-                  <p>Find a starting point – or upload your own plans.</p>
+                  <p>Find a starting point for your new home.</p>
                 </div>{" "}
               </li>{" "}
               <li className="process-step">
@@ -161,16 +161,13 @@ export default function HomeownersPage() {
               <p className="eyebrow eyebrow--ruled">ADDA-BUILD design library</p>
               <h2 id="designs-title">Bring your future home to life.</h2>
               <p className="lead">
-                Browse house designs with floor area, bedrooms, drawings and images – or start from your own plans.
+                Browse house designs with floor area, bedrooms, drawings and images to find your starting point.
               </p>{" "}
               <span className="pending-tag">Design library – client input required</span>{" "}
               <div className="btn-row">
                 {" "}
                 <a className="btn btn--primary" href="/build/#designs">
                   Browse designs
-                </a>{" "}
-                <a className="btn btn--outline" href={"/build/start/?audience=homeowner&route=upload"}>
-                  Upload your plans
                 </a>{" "}
               </div>
             </div>
@@ -287,7 +284,7 @@ export default function HomeownersPage() {
                 <summary>Do I need my own plans?</summary>
                 <div className="accordion__body">
                   <p>
-                    No. Browse designs in ADDA-BUILD, upload your own plans, or describe your project and we will help
+                    No. Browse designs in ADDA-BUILD or describe your project and we will help
                     you identify the next step.
                   </p>
                 </div>

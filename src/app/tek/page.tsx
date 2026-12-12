@@ -219,7 +219,7 @@ export default function TekPage() {
                 <div className="process-step__body">
                   {" "}
                   <span className="sb-tag">ADDA-BUILD</span> <h3>Design</h3>
-                  <p>Your selected design, uploaded plans or development configuration.</p>
+                  <p>Your selected design or development configuration.</p>
                 </div>{" "}
               </li>{" "}
               <li className="process-step">

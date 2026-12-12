@@ -4,7 +4,7 @@ import Styles from "@/components/Styles";
 export const metadata: Metadata = {
   title: "ADDA-BUILD – Bring your project to life | ADDA",
   description:
-    "Explore house designs, upload your own plans or configure a development. Choose your preferences and take the next step towards an engineered timber-frame solution.",
+    "Explore house designs or configure a development. Choose your preferences and take the next step towards an engineered timber-frame solution.",
 };
 
 export default function BuildPage() {
@@ -34,7 +34,7 @@ export default function BuildPage() {
               </p>
               <h1 id="page-title">Bring your project to life.</h1>
               <p className="lead">
-                Explore house designs, upload your own plans or configure a development. Choose your preferences and
+                Explore house designs or configure a development. Choose your preferences and
                 take the next step towards an engineered timber-frame solution.
               </p>
               <div className="btn-row" id="hero-cta">
@@ -53,10 +53,9 @@ export default function BuildPage() {
           </div>
           <div className="hero__strip">
             <div className="container hero__strip-inner">
-              <ul className="hero__words" role="list" aria-label="Three ways to start">
+              <ul className="hero__words" role="list" aria-label="Ways to start">
                 {" "}
                 <li>Browse designs</li>
-                <li>Upload plans</li>
                 <li>Configure a development</li>{" "}
               </ul>{" "}
               <a className="link-arrow" href="#how-it-works">
@@ -104,38 +103,6 @@ export default function BuildPage() {
                     </p>{" "}
                     <span className="audience-card__cta">
                       Browse designs{" "}
-                      <svg aria-hidden="true">
-                        <use href="#i-arrow" />
-                      </svg>
-                    </span>{" "}
-                  </div>{" "}
-                </a>{" "}
-              </li>{" "}
-              <li>
-                {" "}
-                <a className="audience-card" href="/build/start/?route=upload">
-                  {" "}
-                  <div className="media">
-                    {" "}
-                    <img
-                      src="/assets/img/concept/concept-cad-design.webp"
-                      width="500"
-                      height="170"
-                      loading="lazy"
-                      decoding="async"
-                      alt="Concept image (not an ADDA project): timber-frame wall drawing on a digital design screen"
-                    />{" "}
-                    <span className="concept-label concept-label--top">Concept image</span>{" "}
-                  </div>
-                  <div className="audience-card__body">
-                    {" "}
-                    <span className="audience-card__index">02</span>{" "}
-                    <h3 className="audience-card__title">Upload your plans</h3>
-                    <p className="audience-card__text">
-                      Already have drawings? Upload your PDF plans and tell us about your site and requirements.
-                    </p>{" "}
-                    <span className="audience-card__cta">
-                      Upload plans{" "}
                       <svg aria-hidden="true">
                         <use href="#i-arrow" />
                       </svg>
@@ -196,7 +163,7 @@ export default function BuildPage() {
                 <h3>The ADDA design library is being prepared.</h3>
                 <p>
                   Approved house designs – each with floor area, bedrooms, drawings and images – will be published here.
-                  Until then, upload your own plans or describe your project and our team will help you identify the
+                  Until then, describe your project and our team will help you identify the
                   next step.
                 </p>{" "}
                 <span className="pending-tag">
@@ -205,8 +172,8 @@ export default function BuildPage() {
               </div>
               <div className="btn-row">
                 {" "}
-                <a className="btn btn--primary" href="/build/start/?route=upload">
-                  Upload your plans{" "}
+                <a className="btn btn--primary" href="/build/start/">
+                  Describe your project{" "}
                   <svg aria-hidden="true">
                     <use href="#i-arrow" />
                   </svg>
@@ -329,7 +296,7 @@ export default function BuildPage() {
                 <div className="process-step__body">
                   {" "}
                   <span className="sb-tag sb-tag--gold">Design</span> <h3>Choose a starting point</h3>
-                  <p>Select an approved design or upload your own PDF plans.</p>
+                  <p>Select an approved design or ask the team for advice.</p>
                 </div>{" "}
               </li>{" "}
               <li className="process-step">

@@ -394,7 +394,7 @@ export default function HomePage() {
                   <div className="hc-journey__text">
                     {" "}
                     <span className="sb-tag">ADDA-BUILD</span> <h3>Design it</h3>
-                    <p>Browse house designs, upload your own plans or configure a development.</p>
+                    <p>Browse house designs or configure a development.</p>
                   </div>
                   <div className="hc-journey__visual" aria-hidden="true">
                     {" "}

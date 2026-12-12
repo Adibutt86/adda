@@ -54,7 +54,7 @@ export default function ArchitectsPage() {
               <ul className="hero__words" role="list" aria-label="Your journey">
                 {" "}
                 <li>Technical resources</li>
-                <li>Drawings</li>
+                <li>Specification</li>
                 <li>Engineering</li>{" "}
               </ul>{" "}
               <a className="link-arrow" href="#journey">
@@ -73,7 +73,7 @@ export default function ArchitectsPage() {
               <div className="section-head__text">
                 <p className="eyebrow">Your journey</p>
                 <h2 id="journey-title">From technical resources to an engineering enquiry.</h2>
-                <p className="lead">Explore the systems, share your drawings and collaborate with engineering.</p>
+                <p className="lead">Explore the systems, describe your project and collaborate with engineering.</p>
               </div>
             </div>
             <ol className="process-steps" role="list" data-motion="">
@@ -96,17 +96,6 @@ export default function ArchitectsPage() {
                 </span>{" "}
                 <div className="process-step__body">
                   {" "}
-                  <span className="sb-tag">ADDA-BUILD</span> <h3>Upload drawings</h3>
-                  <p>Share your PDF drawings as part of a project.</p>
-                </div>{" "}
-              </li>{" "}
-              <li className="process-step">
-                {" "}
-                <span className="process-step__num" aria-hidden="true">
-                  3
-                </span>{" "}
-                <div className="process-step__body">
-                  {" "}
                   <span className="sb-tag">ADDA-BUILD</span> <h3>Describe the project</h3>
                   <p>Site county, units, target date and requirements.</p>
                 </div>{" "}
@@ -114,7 +103,7 @@ export default function ArchitectsPage() {
               <li className="process-step">
                 {" "}
                 <span className="process-step__num" aria-hidden="true">
-                  4
+                  3
                 </span>{" "}
                 <div className="process-step__body">
                   {" "}
@@ -130,8 +119,8 @@ export default function ArchitectsPage() {
                 </svg>
                 All technical files require engineering approval before publication.
               </p>{" "}
-              <a className="btn btn--primary" href={"/build/start/?audience=architect&route=upload"}>
-                Upload drawings{" "}
+              <a className="btn btn--primary" href={"/build/start/?audience=architect"}>
+                Describe your project{" "}
                 <svg aria-hidden="true">
                   <use href="#i-arrow" />
                 </svg>
@@ -232,7 +221,7 @@ export default function ArchitectsPage() {
                 <li>
                   Technical details and standard assemblies <span className="pending-tag">Client input required</span>
                 </li>{" "}
-                <li>Upload drawings in ADDA-BUILD</li> <li>Collaborative project support from engineering</li>{" "}
+                <li>Collaborative project support from engineering</li>{" "}
                 <li>
                   CPD-style technical sessions <span className="pending-tag">Proposed – client to confirm</span>
                 </li>{" "}
@@ -270,15 +259,6 @@ export default function ArchitectsPage() {
                       ADDA-QUAL
                     </a>{" "}
                     only with approved, assembly-specific evidence.
-                  </p>
-                </div>
-              </details>
-              <details>
-                <summary>Can I share drawings for a project?</summary>
-                <div className="accordion__body">
-                  <p>
-                    Yes – upload PDF drawings in ADDA-BUILD or attach them to an engineering enquiry. Files are stored
-                    privately on the live site.
                   </p>
                 </div>
               </details>

@@ -45,7 +45,7 @@ export default function BuildStartPage() {
                 <svg aria-hidden="true">
                   <use href="#i-info" />
                 </svg>
-                Website prototype: entries and files are not sent, uploaded or stored.
+                Website prototype: entries are not sent or stored.
               </p>
             </div>
           </div>
@@ -236,17 +236,11 @@ export default function BuildStartPage() {
                         <input
                           type="radio"
                           name="start"
-                          value="upload"
+                          value="advice"
+                          defaultChecked
                           data-validate="required"
                           data-message="Choose how you would like to start."
                         />
-                        <span className="choice-card__body">
-                          <strong>Upload my own plans</strong>
-                          <span>PDF drawings of your home or development.</span>
-                        </span>
-                      </label>{" "}
-                      <label className="choice-card">
-                        <input type="radio" name="start" value="advice" data-validate="required" />
                         <span className="choice-card__body">
                           <strong>Not sure yet</strong>
                           <span>Describe your project and we will help you identify the next step.</span>
@@ -255,32 +249,6 @@ export default function BuildStartPage() {
                     </div>
                     <p className="field__error" data-error-for="start" role="alert" />
                   </fieldset>
-                  <div className="field" data-upload-block="" hidden>
-                    {" "}
-                    <span className="field__label" id="plans-label">
-                      PDF plans
-                    </span>{" "}
-                    <div className="file-drop">
-                      {" "}
-                      <input
-                        type="file"
-                        name="plans"
-                        accept="application/pdf,.pdf"
-                        multiple
-                        data-file-input=""
-                        aria-labelledby="plans-label"
-                        aria-describedby="plans-hint"
-                      />{" "}
-                      <p className="file-drop__text">
-                        <strong>Choose PDF files</strong> or drag them here
-                      </p>
-                      <p className="field__hint" id="plans-hint">
-                        PDF only · maximum file size to be confirmed by ADDA. Prototype: files are listed, not uploaded.
-                      </p>
-                    </div>
-                    <ul className="file-list" role="list" data-file-list="" />
-                    <p className="field__error" data-error-for="plans" role="alert" />
-                  </div>
                 </section>
                 {/* STEP 3 · SPECIFICATION */}
                 <section className="flow__step" data-step="3" aria-labelledby="s3-title" hidden>

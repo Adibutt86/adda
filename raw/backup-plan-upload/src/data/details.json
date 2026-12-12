@@ -1,0 +1,211 @@
+{
+  "_readme": "Detail pages rendered by tools/build_details.py into <path>/index.html. Any value starting with '[' is shown as a [CLIENT INPUT REQUIRED] tag. template_preview pages show placeholder layouts only (noindex). Fields follow the CMS models in the website brief (§07, §10, §11, §14, §15).",
+  "pages": [
+    {
+      "path": "tek/wall-panels",
+      "variant": "product",
+      "section": { "name": "ADDA-TEK", "href": "/tek/", "colour": "gold", "word": "Tek" },
+      "type_label": "Engineered timber system",
+      "title": "Wall panels",
+      "description": "Engineered timber-frame wall panels from ADDA-TEK. Approved specifications, datasheets and BIM files are published after engineering approval.",
+      "lead": "Engineered timber-frame wall panels for homes and housing developments – part of an approach that connects design, manufacture and installation.",
+      "chips": ["ADDA-TEK", "Wall, floor & roof systems"],
+      "visual": { "kind": "svg", "name": "wall", "caption": "Generic illustration – not an approved assembly detail." },
+      "blocks": [
+        { "heading": "Description", "paragraphs": ["Engineered timber-frame wall panels, designed and manufactured as part of your ADDA project."], "pending": "Approved product description – client input required" },
+        { "heading": "Applications", "pending": "Applications – client input required" },
+        { "heading": "Approved specifications", "paragraphs": ["No specifications, U-values, fire ratings or warranties are shown until approved, assembly-specific evidence is supplied."], "pending": "Approved specifications – client input required" },
+        { "heading": "Limitations", "pending": "Limitations – client input required" },
+        { "heading": "Related case studies", "paragraphs": ["Projects using this system will be linked from ADDA-DONE once approved."], "pending": "Related case studies – client input required" }
+      ],
+      "facts": [["Product", "Wall panels"], ["Family", "ADDA-TEK engineered timber systems"], ["Version", "[Version]"], ["Date", "[Date]"], ["Datasheet", "[Datasheet]"], ["BIM file", "[BIM file]"]],
+      "actions": [
+        { "label": "Discuss your specification", "href": "/ask/?enquiry=specification", "style": "primary" },
+        { "label": "Technical downloads", "href": "/tek/#downloads", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Other engineered timber systems.", "items": [
+        { "title": "Roof trusses", "small": "System", "text": "Engineered timber roof trusses.", "href": "/tek/roof-trusses/", "colour": "gold" },
+        { "title": "Posi-Joists", "small": "System", "text": "Posi-Joist floor joist systems.", "href": "/tek/posi-joists/", "colour": "pink" },
+        { "title": "Qual", "small": "ADDA-", "text": "Excellence you can measure.", "href": "/qual/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-TEK", "title": "Discuss your specification.", "lead": "Explore engineered timber systems, technical information and collaborative design support.", "primary": { "label": "Discuss your specification", "href": "/ask/?enquiry=specification" }, "secondary": { "label": "All systems", "href": "/tek/" } }
+    },
+    {
+      "path": "tek/roof-trusses",
+      "variant": "product",
+      "section": { "name": "ADDA-TEK", "href": "/tek/", "colour": "gold", "word": "Tek" },
+      "type_label": "Engineered timber system",
+      "title": "Roof trusses",
+      "description": "Engineered timber roof trusses from ADDA-TEK. Approved specifications, datasheets and BIM files are published after engineering approval.",
+      "lead": "Engineered timber roof trusses, designed and manufactured for your project – part of an approach that connects design, manufacture and installation.",
+      "chips": ["ADDA-TEK", "Wall, floor & roof systems"],
+      "visual": { "kind": "svg", "name": "truss", "caption": "Generic illustration – not an approved truss design." },
+      "blocks": [
+        { "heading": "Description", "paragraphs": ["Engineered timber roof trusses, designed and manufactured as part of your ADDA project."], "pending": "Approved product description – client input required" },
+        { "heading": "Applications", "pending": "Applications – client input required" },
+        { "heading": "Approved specifications", "paragraphs": ["No specifications, spans or performance figures are shown until approved, assembly-specific evidence is supplied."], "pending": "Approved specifications – client input required" },
+        { "heading": "Limitations", "pending": "Limitations – client input required" },
+        { "heading": "Related case studies", "paragraphs": ["Projects using this system will be linked from ADDA-DONE once approved."], "pending": "Related case studies – client input required" }
+      ],
+      "facts": [["Product", "Roof trusses"], ["Family", "ADDA-TEK engineered timber systems"], ["Version", "[Version]"], ["Date", "[Date]"], ["Datasheet", "[Datasheet]"], ["BIM file", "[BIM file]"]],
+      "actions": [
+        { "label": "Discuss your specification", "href": "/ask/?enquiry=specification", "style": "primary" },
+        { "label": "Technical downloads", "href": "/tek/#downloads", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Other engineered timber systems.", "items": [
+        { "title": "Wall panels", "small": "System", "text": "Engineered timber-frame wall panels.", "href": "/tek/wall-panels/", "colour": "pink" },
+        { "title": "Posi-Joists", "small": "System", "text": "Posi-Joist floor joist systems.", "href": "/tek/posi-joists/", "colour": "gold" },
+        { "title": "Qual", "small": "ADDA-", "text": "Excellence you can measure.", "href": "/qual/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-TEK", "title": "Discuss your specification.", "lead": "Explore engineered timber systems, technical information and collaborative design support.", "primary": { "label": "Discuss your specification", "href": "/ask/?enquiry=specification" }, "secondary": { "label": "All systems", "href": "/tek/" } }
+    },
+    {
+      "path": "tek/posi-joists",
+      "variant": "product",
+      "section": { "name": "ADDA-TEK", "href": "/tek/", "colour": "gold", "word": "Tek" },
+      "type_label": "Engineered timber system",
+      "title": "Posi-Joists",
+      "description": "Posi-Joist floor joist systems from ADDA-TEK. Approved specifications, datasheets and BIM files are published after engineering approval.",
+      "lead": "Posi-Joist floor joist systems as part of an engineered timber-frame solution that connects design, manufacture and installation.",
+      "chips": ["ADDA-TEK", "Wall, floor & roof systems"],
+      "visual": { "kind": "svg", "name": "joist", "caption": "Generic illustration – not an approved joist specification." },
+      "blocks": [
+        { "heading": "Description", "paragraphs": ["Posi-Joist floor joist systems, supplied as part of your ADDA project."], "pending": "Approved product description – client input required" },
+        { "heading": "Applications", "pending": "Applications – client input required" },
+        { "heading": "Approved specifications", "paragraphs": ["No specifications, spans or performance figures are shown until approved, assembly-specific evidence is supplied."], "pending": "Approved specifications – client input required" },
+        { "heading": "Limitations", "pending": "Limitations – client input required" },
+        { "heading": "Related case studies", "paragraphs": ["Projects using this system will be linked from ADDA-DONE once approved."], "pending": "Related case studies – client input required" }
+      ],
+      "facts": [["Product", "Posi-Joists"], ["Family", "ADDA-TEK engineered timber systems"], ["Version", "[Version]"], ["Date", "[Date]"], ["Datasheet", "[Datasheet]"], ["BIM file", "[BIM file]"]],
+      "actions": [
+        { "label": "Discuss your specification", "href": "/ask/?enquiry=specification", "style": "primary" },
+        { "label": "Technical downloads", "href": "/tek/#downloads", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Other engineered timber systems.", "items": [
+        { "title": "Wall panels", "small": "System", "text": "Engineered timber-frame wall panels.", "href": "/tek/wall-panels/", "colour": "pink" },
+        { "title": "Roof trusses", "small": "System", "text": "Engineered timber roof trusses.", "href": "/tek/roof-trusses/", "colour": "gold" },
+        { "title": "Qual", "small": "ADDA-", "text": "Excellence you can measure.", "href": "/qual/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-TEK", "title": "Discuss your specification.", "lead": "Explore engineered timber systems, technical information and collaborative design support.", "primary": { "label": "Discuss your specification", "href": "/ask/?enquiry=specification" }, "secondary": { "label": "All systems", "href": "/tek/" } }
+    },
+    {
+      "path": "build/design-name",
+      "variant": "design",
+      "template_preview": true,
+      "section": { "name": "ADDA-BUILD", "href": "/build/", "colour": "pink", "word": "Build" },
+      "type_label": "House design",
+      "title": "[Design name]",
+      "description": "Template preview for an ADDA-BUILD house design.",
+      "lead": "[Design summary]",
+      "chips": ["[Floor area] m²", "[Bedrooms] bedrooms", "[Audience]"],
+      "visual": { "kind": "placeholders", "labels": ["Exterior image – client input required", "Floor plan – client input required", "Interior image – client input required"] },
+      "blocks": [
+        { "heading": "Overview", "pending": "Design description – client input required" },
+        { "heading": "Floor plans and drawings", "pending": "Approved drawings – client input required" },
+        { "heading": "Specification options", "paragraphs": ["Only validated combinations are offered; unavailable options are shown clearly."], "items": [["Approved layout and specification options", "planned"]] },
+        { "heading": "Indicative economics", "paragraphs": ["Explore the potential economics of this design in ADDA-NOMICS – illustrative only, with no guaranteed savings."] }
+      ],
+      "facts": [["Floor area", "[Floor area] m²"], ["Bedrooms", "[Bedrooms]"], ["Drawings", "[Drawings]"], ["Images", "[Images]"]],
+      "actions": [
+        { "label": "Select this design", "href": "/build/start/", "style": "primary" },
+        { "label": "See indicative economics", "href": "/nomics/", "style": "outline" }
+      ],
+      "facts_note": "All configurations are indicative until professionally reviewed.",
+      "related": { "eyebrow": "Continue", "title": "Explore more.", "items": [
+        { "title": "Designs", "small": "ADDA-BUILD", "text": "Back to the design library.", "href": "/build/#designs", "colour": "pink" },
+        { "title": "Nomics", "small": "ADDA-", "text": "The economics of building smarter.", "href": "/nomics/", "colour": "gold" },
+        { "title": "Ask", "small": "ADDA-", "text": "Let's build something together.", "href": "/ask/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-BUILD", "title": "Bring your project to life.", "lead": "Select a design, upload your own plans or configure a development.", "primary": { "label": "Start your project", "href": "/build/start/" }, "secondary": { "label": "Request advice", "href": "/ask/" } }
+    },
+    {
+      "path": "ice/innovation-project",
+      "variant": "innovation",
+      "template_preview": true,
+      "section": { "name": "ADDA-ICE", "href": "/ice/", "colour": "pink", "word": "Ice" },
+      "type_label": "Innovation project",
+      "title": "[Innovation project title]",
+      "description": "Template preview for an ADDA-ICE innovation project.",
+      "lead": "[Project summary]",
+      "status": "planned",
+      "chips": ["[Topic]"],
+      "visual": { "kind": "placeholders", "labels": ["Project image – client input required", "Diagram – client input required", "Image – client input required"] },
+      "blocks": [
+        { "heading": "Status", "paragraphs": ["Every innovation project shows whether it is planned, in pilot or operational. Nothing is shown as operational until ADDA approves the evidence."], "items": [["Planned", "planned"], ["Pilot", "pilot"], ["Operational", "operational"]] },
+        { "heading": "Objectives", "pending": "Objectives – client input required" },
+        { "heading": "Evidence", "pending": "Approved evidence – client input required" },
+        { "heading": "Approved partner credits", "paragraphs": ["Partners are credited only with their approval."], "pending": "Partner credits – client input required" }
+      ],
+      "facts": [["Status", "[Planned / pilot / operational]"], ["Topic", "[Topic]"], ["Start", "[Date]"], ["Partners", "[Approved partners]"]],
+      "actions": [
+        { "label": "Arrange a visit", "href": "/ask/?enquiry=visit", "style": "primary" },
+        { "label": "All innovation", "href": "/ice/", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Explore more.", "items": [
+        { "title": "Ice", "small": "ADDA-", "text": "Engineering the future.", "href": "/ice/", "colour": "pink" },
+        { "title": "Tek", "small": "ADDA-", "text": "Technology meets construction.", "href": "/tek/", "colour": "gold" },
+        { "title": "Now", "small": "ADDA-", "text": "Shaping tomorrow, today.", "href": "/now/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-ICE", "title": "Arrange a visit.", "lead": "Interested in developer visits, architectural workshops or demonstrations? Tell us what you would like to see.", "primary": { "label": "Arrange a visit", "href": "/ask/?enquiry=visit" }, "secondary": { "label": "Explore ADDA-ICE", "href": "/ice/" } }
+    },
+    {
+      "path": "done/project-name",
+      "variant": "case-study",
+      "template_preview": true,
+      "section": { "name": "ADDA-DONE", "href": "/done/", "colour": "gold", "word": "Done" },
+      "type_label": "Case study",
+      "title": "[Project title]",
+      "description": "Template preview for an ADDA-DONE case study.",
+      "lead": "[Project summary]",
+      "chips": ["[County]", "[Units] units", "[Project type]", "[Completion date]"],
+      "visual": { "kind": "placeholders", "labels": ["Project photography – client input required", "Photo – client input required", "Photo – client input required"] },
+      "blocks": [
+        { "heading": "Scope", "pending": "Scope – client input required" },
+        { "heading": "Challenge", "pending": "Challenge – client input required" },
+        { "heading": "Solution", "pending": "Solution – client input required" },
+        { "heading": "Timeline", "pending": "Timeline – client input required" },
+        { "heading": "Verified outcomes", "paragraphs": ["Measurable outcomes are shown only where verified."], "pending": "Verified outcomes – client input required" },
+        { "heading": "Approved testimonial", "testimonial": true, "pending": "Approved testimonial – client input required" }
+      ],
+      "facts": [["Location", "[County]"], ["Units", "[Units]"], ["Project type", "[Project type]"], ["Completed", "[Completion date]"], ["Client permission", "[Required before publication]"], ["Related design", "[Design]"]],
+      "actions": [
+        { "label": "Start a similar project", "href": "/build/start/", "style": "primary" },
+        { "label": "Request a consultation", "href": "/ask/", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Explore more.", "items": [
+        { "title": "Done", "small": "ADDA-", "text": "Back to all projects.", "href": "/done/", "colour": "gold" },
+        { "title": "Build", "small": "ADDA-", "text": "Bring your vision to life.", "href": "/build/", "colour": "pink" },
+        { "title": "Qual", "small": "ADDA-", "text": "Excellence you can measure.", "href": "/qual/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-DONE", "title": "Start a similar project.", "lead": "Browse designs, upload your plans or configure a development.", "primary": { "label": "Start a similar project", "href": "/build/start/" }, "secondary": { "label": "Request a consultation", "href": "/ask/" } }
+    },
+    {
+      "path": "now/article-name",
+      "variant": "article",
+      "template_preview": true,
+      "section": { "name": "ADDA-NOW", "href": "/now/", "colour": "pink", "word": "Now" },
+      "type_label": "Story",
+      "title": "[Article title]",
+      "description": "Template preview for an ADDA-NOW article or video.",
+      "lead": "[Article standfirst]",
+      "chips": ["[Category – Inside ADDA, ADDA in Action, ADDA Insights or ADDA-BOY]", "[Date]"],
+      "visual": { "kind": "placeholders", "single": true, "labels": ["Featured image or video – client input required"] },
+      "blocks": [
+        { "heading": "[Section heading]", "pending": "Article body – client input required" },
+        { "heading": "Next step", "paragraphs": ["Every ADDA-NOW story links to the relevant next step – ADDA-BUILD, ADDA-NOMICS or ADDA-ASK."] }
+      ],
+      "facts": [["Category", "[Category]"], ["Published", "[Date]"], ["Author", "[Author]"]],
+      "copy_link": true,
+      "actions": [
+        { "label": "Explore ADDA-BUILD", "href": "/build/", "style": "primary" },
+        { "label": "All stories", "href": "/now/#stories", "style": "outline" }
+      ],
+      "related": { "eyebrow": "Related", "title": "Keep exploring.", "items": [
+        { "title": "Now", "small": "ADDA-", "text": "Back to all stories.", "href": "/now/", "colour": "pink" },
+        { "title": "Build", "small": "ADDA-", "text": "Bring your vision to life.", "href": "/build/", "colour": "pink" },
+        { "title": "Ask", "small": "ADDA-", "text": "Let's build something together.", "href": "/ask/", "colour": "pink" }
+      ] },
+      "cta": { "eyebrow": "ADDA-NOW", "title": "Bring your project to life.", "lead": "Explore house designs, upload your own plans or configure a development.", "primary": { "label": "Explore ADDA-BUILD", "href": "/build/" }, "secondary": { "label": "Follow ADDA", "href": "/now/#follow" } }
+    }
+  ]
+}

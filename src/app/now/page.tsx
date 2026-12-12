@@ -485,7 +485,7 @@ export default function NowPage() {
               <h2 id="cta-title" className="cta-band__title">
                 Bring your project to life.
               </h2>
-              <p className="lead">Explore house designs, upload your own plans or configure a development.</p>
+              <p className="lead">Explore house designs or configure a development.</p>
             </div>
             <div className="btn-row">
               {" "}

@@ -355,7 +355,7 @@ export default function DonePage() {
                 Start a similar project.
               </h2>
               <p className="lead">
-                Browse designs, upload your plans or configure a development – and take the next step towards an
+                Browse designs or configure a development – and take the next step towards an
                 engineered timber-frame solution.
               </p>
             </div>

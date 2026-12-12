@@ -202,7 +202,6 @@ export function initBuildIntake() {
   const audience = params.get('audience');
   if (audience && LABELS.audience[audience]) field('audience').value = audience;
   const route = params.get('route');
-  if (route === 'upload') field('start').value = 'upload';
   if (route === 'development') {
     if (!audience) field('audience').value = 'developer';
     const type = field('projectType');

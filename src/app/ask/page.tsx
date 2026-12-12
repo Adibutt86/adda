@@ -327,33 +327,6 @@ export default function AskPage() {
                     />{" "}
                     <p className="field__error" data-error-for="message" />
                   </div>
-                  <div className="field span-2">
-                    {" "}
-                    <span className="field__label" id="ask-plans-label">
-                      Plans <span className="optional">(optional)</span>
-                    </span>{" "}
-                    <div className="file-drop">
-                      {" "}
-                      <input
-                        type="file"
-                        id="ask-plans"
-                        name="plans"
-                        accept="application/pdf,.pdf"
-                        multiple
-                        data-file-list="ask-file-list"
-                        aria-labelledby="ask-plans-label"
-                        aria-describedby="ask-plans-hint"
-                      />{" "}
-                      <p className="file-drop__text">
-                        <strong>Choose PDF files</strong> or drag them here
-                      </p>
-                      <p className="field__hint" id="ask-plans-hint">
-                        PDF only · maximum file size to be confirmed. Prototype: files are listed, not uploaded.
-                      </p>
-                    </div>
-                    <ul className="file-list" role="list" id="ask-file-list" />
-                    <p className="field__error" data-error-for="plans" />
-                  </div>
                 </div>
                 <p className="notice">
                   <svg aria-hidden="true">
@@ -423,10 +396,6 @@ export default function AskPage() {
                   <div>
                     <dt>Target date</dt>
                     <dd data-echo="targetDate" />
-                  </div>
-                  <div>
-                    <dt>Plans</dt>
-                    <dd data-echo="plans" />
                   </div>
                 </dl>
                 <p className="notice">
@@ -524,18 +493,6 @@ export default function AskPage() {
                   <p>
                     On the live site you receive a confirmation with a reference and an acknowledgement email, and the
                     right member of the ADDA team is notified. Enquiries are not sent from this website prototype.
-                  </p>
-                </div>
-              </details>
-              <details>
-                <summary>Can I send my drawings?</summary>
-                <div className="accordion__body">
-                  <p>
-                    Yes – you can add PDF plans to your enquiry, or upload them as part of your project in{" "}
-                    <a className="link-arrow" href="/build/start/?route=upload">
-                      ADDA-BUILD
-                    </a>
-                    . Files are stored privately on the live site.
                   </p>
                 </div>
               </details>

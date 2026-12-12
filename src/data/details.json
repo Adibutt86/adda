@@ -116,7 +116,7 @@
         { "title": "Nomics", "small": "ADDA-", "text": "The economics of building smarter.", "href": "/nomics/", "colour": "gold" },
         { "title": "Ask", "small": "ADDA-", "text": "Let's build something together.", "href": "/ask/", "colour": "pink" }
       ] },
-      "cta": { "eyebrow": "ADDA-BUILD", "title": "Bring your project to life.", "lead": "Select a design, upload your own plans or configure a development.", "primary": { "label": "Start your project", "href": "/build/start/" }, "secondary": { "label": "Request advice", "href": "/ask/" } }
+      "cta": { "eyebrow": "ADDA-BUILD", "title": "Bring your project to life.", "lead": "Select a design or configure a development.", "primary": { "label": "Start your project", "href": "/build/start/" }, "secondary": { "label": "Request advice", "href": "/ask/" } }
     },
     {
       "path": "ice/innovation-project",
@@ -177,7 +177,7 @@
         { "title": "Build", "small": "ADDA-", "text": "Bring your vision to life.", "href": "/build/", "colour": "pink" },
         { "title": "Qual", "small": "ADDA-", "text": "Excellence you can measure.", "href": "/qual/", "colour": "pink" }
       ] },
-      "cta": { "eyebrow": "ADDA-DONE", "title": "Start a similar project.", "lead": "Browse designs, upload your plans or configure a development.", "primary": { "label": "Start a similar project", "href": "/build/start/" }, "secondary": { "label": "Request a consultation", "href": "/ask/" } }
+      "cta": { "eyebrow": "ADDA-DONE", "title": "Start a similar project.", "lead": "Browse designs or configure a development.", "primary": { "label": "Start a similar project", "href": "/build/start/" }, "secondary": { "label": "Request a consultation", "href": "/ask/" } }
     },
     {
       "path": "now/article-name",
@@ -205,7 +205,7 @@
         { "title": "Build", "small": "ADDA-", "text": "Bring your vision to life.", "href": "/build/", "colour": "pink" },
         { "title": "Ask", "small": "ADDA-", "text": "Let's build something together.", "href": "/ask/", "colour": "pink" }
       ] },
-      "cta": { "eyebrow": "ADDA-NOW", "title": "Bring your project to life.", "lead": "Explore house designs, upload your own plans or configure a development.", "primary": { "label": "Explore ADDA-BUILD", "href": "/build/" }, "secondary": { "label": "Follow ADDA", "href": "/now/#follow" } }
+      "cta": { "eyebrow": "ADDA-NOW", "title": "Bring your project to life.", "lead": "Explore house designs or configure a development.", "primary": { "label": "Explore ADDA-BUILD", "href": "/build/" }, "secondary": { "label": "Follow ADDA", "href": "/now/#follow" } }
     }
   ]
 }

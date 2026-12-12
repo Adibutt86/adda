@@ -163,7 +163,7 @@ export default function DifferencePage() {
                 </span>{" "}
                 <h3>Simpler design</h3>
                 <p>
-                  A guided digital design journey in ADDA-BUILD – browse designs, upload plans or configure a
+                  A guided digital design journey in ADDA-BUILD – browse designs or configure a
                   development.
                 </p>{" "}
               </li>{" "}
