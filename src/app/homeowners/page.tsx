@@ -121,8 +121,8 @@ export default function HomeownersPage() {
                 </span>{" "}
                 <div className="process-step__body">
                   {" "}
-                  <span className="sb-tag sb-tag--gold">ADDA-ME · ASK</span> <h3>Save or request advice</h3>
-                  <p>Register your project or speak to the ADDA team.</p>
+                  <span className="sb-tag sb-tag--gold">ASK</span> <h3>Request advice</h3>
+                  <p>Speak to the ADDA team about your project.</p>
                 </div>{" "}
               </li>{" "}
             </ol>
@@ -220,11 +220,8 @@ export default function HomeownersPage() {
                 <span className="numeral" aria-hidden="true">
                   03
                 </span>{" "}
-                <h3>Save your project</h3>
-                <p>
-                  Register with ADDA-ME. A project dashboard with saved designs and estimates is planned for a later
-                  phase.
-                </p>{" "}
+                <h3>Talk to the team</h3>
+                <p>Send an enquiry and the ADDA team will help you with the next step.</p>{" "}
               </li>{" "}
               <li className="value-item">
                 {" "}
@@ -269,19 +266,6 @@ export default function HomeownersPage() {
                     Now
                   </span>
                   <span className="subbrand-tile__tag">Shaping tomorrow, today.</span>
-                  <svg aria-hidden="true">
-                    <use href="#i-arrow" />
-                  </svg>
-                </a>
-              </li>{" "}
-              <li>
-                <a className="subbrand-tile subbrand-tile--gold" href="/me/">
-                  <span className="subbrand-tile__num">03</span>
-                  <span className="subbrand-tile__name sb sb--gold">
-                    <small>ADDA-</small>
-                    Me
-                  </span>
-                  <span className="subbrand-tile__tag">Your project. Your space.</span>
                   <svg aria-hidden="true">
                     <use href="#i-arrow" />
                   </svg>

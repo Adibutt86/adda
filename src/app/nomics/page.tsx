@@ -317,18 +317,6 @@ export default function NomicsPage() {
                 </div>
                 <div className="calc__more">
                   {" "}
-                  <a
-                    className="link-arrow"
-                    href="/me/"
-                    data-pending="feature"
-                    data-label="Save to ADDA-ME"
-                    data-pending-text="Saving estimates to ADDA-ME is part of a later phase."
-                  >
-                    Save to ADDA-ME{" "}
-                    <svg aria-hidden="true">
-                      <use href="#i-arrow" />
-                    </svg>
-                  </a>{" "}
                   <a className="link-arrow" href="/build/start/">
                     Start a project in ADDA-BUILD{" "}
                     <svg aria-hidden="true">

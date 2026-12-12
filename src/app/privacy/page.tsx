@@ -87,9 +87,6 @@ export default function PrivacyPage() {
                   plans, site county, units, target date, requirements and contact details.
                 </li>
                 <li>
-                  <strong>Registration (ADDA-ME):</strong> name, email, audience and optional company.
-                </li>
-                <li>
                   <strong>Newsletter (ADDA-NOW):</strong> email address, with your marketing consent.
                 </li>
               </ul>
@@ -164,10 +161,6 @@ export default function PrivacyPage() {
                 <li>
                   <strong>Project records and uploaded files:</strong> for the life of the project and then up to 7
                   years, to meet contractual, tax and building-regulation obligations.
-                </li>
-                <li>
-                  <strong>Registrations:</strong> until you ask us to delete your account, or after 24 months of
-                  inactivity.
                 </li>
                 <li>
                   <strong>Newsletter subscriptions:</strong> until you unsubscribe. We then keep a minimal suppression

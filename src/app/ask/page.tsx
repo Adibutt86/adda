@@ -549,18 +549,6 @@ export default function AskPage() {
                 </div>
               </details>
               <details>
-                <summary>Do I need an account?</summary>
-                <div className="accordion__body">
-                  <p>
-                    No. You can send an enquiry without registering.{" "}
-                    <a className="link-arrow" href="/me/">
-                      ADDA-ME
-                    </a>{" "}
-                    will let you keep your project in one place.
-                  </p>
-                </div>
-              </details>
-              <details>
                 <summary>How is my information used?</summary>
                 <div className="accordion__body">
                   <p>

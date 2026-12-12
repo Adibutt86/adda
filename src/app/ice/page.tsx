@@ -226,9 +226,6 @@ export default function IcePage() {
               </div>
             </div>
             <div className="ecosystem">
-              <div className="ecosystem__bar ecosystem__bar--me">
-                <span className="sb sb--gold">ADDA-ME</span> maintains the project record
-              </div>
               <ol className="ecosystem__flow" role="list">
                 {" "}
                 <li className="ecosystem__node">

@@ -130,11 +130,6 @@ export default function Footer() {
                 </a>
               </li>{" "}
               <li>
-                <a href="/me/">
-                  <span className="sb sb--gold">Me</span>
-                </a>
-              </li>{" "}
-              <li>
                 <a href="/ask/">
                   <span className="sb sb--pink">Ask</span>
                 </a>

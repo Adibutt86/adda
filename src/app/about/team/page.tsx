@@ -94,7 +94,6 @@ export default function TeamPage() {
             </div>
             <ul className="team-meet__list" role="list">
               {TEAM.map((m, i) => {
-                const phone = CONTACT.phones.find((p) => p.name === m.name);
                 return (
                   <li className="team-meet__card" key={m.name}>
                     <Portrait member={m} />
@@ -110,11 +109,6 @@ export default function TeamPage() {
                             <li key={f}>{f}</li>
                           ))}
                         </ul>
-                      )}
-                      {phone && (
-                        <a className="team-meet__phone" href={`tel:${phone.tel}`}>
-                          <Icon name="arrow" /> Call {m.name} on {phone.display}
-                        </a>
                       )}
                     </div>
                   </li>

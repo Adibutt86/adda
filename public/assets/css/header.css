@@ -319,3 +319,27 @@
   .header-actions .btn { padding-inline: 0.85rem; }
   .site-header__inner { gap: var(--sp-2); }
 }
+
+/* "You are here": the open page is labelled in words as well as colour ------------------- */
+.dropdown__link { position: relative; }
+.dropdown__link[aria-current] { box-shadow: inset 3px 0 0 var(--adda-pink); }
+.dropdown__link[aria-current]::after,
+.mobile-menu__link[aria-current]::after {
+  content: "You are here";
+  align-self: center;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.6875rem;
+  font-weight: var(--fw-heavy);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--adda-graphite);
+  background: var(--adda-gold);
+}
+.dropdown__link[aria-current]::after { position: absolute; top: var(--sp-3); right: 3rem; }
+.dropdown__link[aria-current] .dropdown__tag { padding-right: 7rem; }
+.mobile-menu__link[aria-current]::after { flex: none; }
+/* Top-level links: a small label under the active item on wide screens */
+.primary-nav__link[aria-current="page"]::before,
+.primary-nav__link.is-current::before,
+.header-link[aria-current="page"]::before { content: none; }

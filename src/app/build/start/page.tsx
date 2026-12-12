@@ -504,18 +504,6 @@ export default function BuildStartPage() {
                         <use href="#i-arrow" />
                       </svg>
                     </a>{" "}
-                    <a
-                      className="link-arrow"
-                      href="/me/"
-                      data-pending="feature"
-                      data-label="Save to ADDA-ME"
-                      data-pending-text="Saving projects to ADDA-ME is part of a later phase. Registration will first be offered as a secure project enquiry."
-                    >
-                      Save project{" "}
-                      <svg aria-hidden="true">
-                        <use href="#i-arrow" />
-                      </svg>
-                    </a>{" "}
                   </div>
                 </section>
                 <div className="flow__nav">

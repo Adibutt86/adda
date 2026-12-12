@@ -252,12 +252,6 @@ export default function Header() {
           </nav>
           <div className="header-actions">
             {" "}
-            <a className="header-link" href="/me/">
-              <svg aria-hidden="true">
-                <use href="#i-user" />
-              </svg>
-              Me
-            </a>{" "}
             <a className="header-link" href="/ask/">
               Ask
             </a>{" "}
@@ -378,12 +372,6 @@ export default function Header() {
                 <a className="mobile-menu__link" href="/now/">
                   <span className="sb sb--pink">Now</span>
                   <span className="dropdown__tag">Shaping tomorrow, today.</span>
-                </a>
-              </li>{" "}
-              <li>
-                <a className="mobile-menu__link" href="/me/">
-                  <span className="sb sb--gold">Me</span>
-                  <span className="dropdown__tag">Your project. Your space.</span>
                 </a>
               </li>{" "}
               <li>

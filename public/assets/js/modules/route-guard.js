@@ -9,7 +9,7 @@
 
 const BUILT_PAGES = new Set([
   // Home and the ten ADDA destinations
-  '/', '/build/', '/build/start/', '/nomics/', '/ice/', '/tek/', '/difference/', '/qual/', '/done/', '/now/', '/me/', '/ask/',
+  '/', '/build/', '/build/start/', '/nomics/', '/ice/', '/tek/', '/difference/', '/qual/', '/done/', '/now/', '/ask/',
   // Audience landing pages
   '/developers/', '/architects/', '/homeowners/',
   // Detail pages (tools/build_details.py) – products, plus template previews

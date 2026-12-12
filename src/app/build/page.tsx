@@ -406,9 +406,6 @@ export default function BuildPage() {
                   Multi-unit schedules <span className="status status--planned">Planned</span>
                 </li>{" "}
                 <li>
-                  Saved versions in ADDA-ME <span className="status status--planned">Planned</span>
-                </li>{" "}
-                <li>
                   Downloadable project summaries <span className="status status--planned">Planned</span>
                 </li>{" "}
               </ul>

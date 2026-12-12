@@ -159,21 +159,8 @@ export default function NotFound() {
                 </a>
               </li>{" "}
               <li>
-                <a className="subbrand-tile subbrand-tile--gold" href="/me/">
-                  <span className="subbrand-tile__num">09</span>
-                  <span className="subbrand-tile__name sb sb--gold">
-                    <small>ADDA-</small>
-                    Me
-                  </span>
-                  <span className="subbrand-tile__tag">Your project. Your space.</span>
-                  <svg aria-hidden="true">
-                    <use href="#i-arrow" />
-                  </svg>
-                </a>
-              </li>{" "}
-              <li>
                 <a className="subbrand-tile" href="/ask/">
-                  <span className="subbrand-tile__num">10</span>
+                  <span className="subbrand-tile__num">09</span>
                   <span className="subbrand-tile__name sb sb--pink">
                     <small>ADDA-</small>
                     Ask

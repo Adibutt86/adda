@@ -220,7 +220,7 @@ export default function DevelopersPage() {
               </div>
             </div>
             <div>
-              <p className="eyebrow">For developer accounts</p>
+              <p className="eyebrow">For developers</p>
               <ul className="feature-list" role="list" style={{ marginTop: "var(--sp-5)" } as React.CSSProperties}>
                 {" "}
                 <li>Early project engagement</li> <li>Tailored ADDA-NOMICS business cases</li>{" "}
@@ -229,9 +229,6 @@ export default function DevelopersPage() {
                 </li>{" "}
                 <li>
                   Multi-unit schedules in ADDA-BUILD <span className="status status--planned">Planned</span>
-                </li>{" "}
-                <li>
-                  Saved projects and quote status in ADDA-ME <span className="status status--planned">Planned</span>
                 </li>{" "}
               </ul>
             </div>
