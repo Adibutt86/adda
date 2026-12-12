@@ -321,9 +321,6 @@
 }
 
 /* "You are here": the open page is labelled in words as well as colour ------------------- */
-.dropdown__link { position: relative; }
-.dropdown__link[aria-current] { box-shadow: inset 3px 0 0 var(--adda-pink); }
-.dropdown__link[aria-current]::after,
 .mobile-menu__link[aria-current]::after {
   content: "You are here";
   align-self: center;
@@ -336,8 +333,6 @@
   color: var(--adda-graphite);
   background: var(--adda-gold);
 }
-.dropdown__link[aria-current]::after { position: absolute; top: var(--sp-3); right: 3rem; }
-.dropdown__link[aria-current] .dropdown__tag { padding-right: 7rem; }
 .mobile-menu__link[aria-current]::after { flex: none; }
 /* Top-level links: a small label under the active item on wide screens */
 .primary-nav__link[aria-current="page"]::before,
